@@ -31,9 +31,17 @@ There are not many signicant objects in the system:
 #* An asset has many Source urls
 #* has one TextField() for a metadata blob (in json)
 # SherdNote ("./djangosherd":http://github.com/ccnmtl/mediathread/blob/master/djangosherd/models.py ) an annotation referencing an Asset (and owned by a User)
+#* when the range* fields are NULL, then it's an annotation on the whole asset.
 # Project ("./project":http://github.com/ccnmtl/mediathread/blob/master/projects/models.py ) an essay with a big TextField for the body
 #* also has participants for collaboration ( ManyToManyField(User) )
 #* embedded annotations are simply A-tags with class="materialCitation"
 #* Projects are versioned with "modelversions":http://github.com/clones/django-modelversions
 # Discussion ("threadedcomments":http://github.com/ericflo/django-threadedcomments)
 #* embedded annotations are done the same way here: A-tags with class="materialCitation"
+
+h2. Deployment
+
+# apache/prod.conf
+# deploy_specific/settings.py
+#* copy from sample_deploy_specific_settings.py and edit 
+#* if you have templates or views, then make sure you add an __init__.py
