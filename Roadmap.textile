@@ -2,6 +2,12 @@ The Columbia Center for New Media Teaching and Learning (CCNMTL) works on featur
 
 Obviously, we'd be excited for others to work on the developing platform for fostering deep analysis of image and video assets.
 
+==Fall 2010==
+* improve class-from-scratch experience (DONE*)
+* ?possible Geo support
+* import/export of projects
+* ADD YOUR FEATURE HERE?
+
 ==Summer 2010==
 * Discussions (DONE)
 * Mediathread rebranding (DONE)
@@ -9,32 +15,26 @@ Obviously, we'd be excited for others to work on the developing platform for fos
 * Real Player support (DONE)
 * transcript support
 * Support http://openvault.wgbh.org/ video (DONE)
-* refine discussions interface (DONE*)
+* refine discussions interface (DONE)
 
 *Extra*
-* ArtStor support (DONE*)
+* ArtStor support (DONE)
 * Gallery-view for assets in project essays
 * Iterate on UI for asset adding/viewing/navigation
 * &lt;video> tag support
-* private discussions (for professor feedback)
+* private discussions (for professor feedback) (DONE)
 * static demo (with saving in browser with HTML5)
-
-==Fall 2010==
-* improve class-from-scratch experience
-* ?possible Geo support
-* import/export of projects
-* ADD YOUR FEATURE HERE?
 
 ---------------------------
 ==Long Term==
 ---------------------------
 
 ==Projects==
-* user-level publishing to world
+* user-level publishing to world (DONE)
 * annotations directly embeddable in project text ("waiting on firefox bug":https://bugzilla.mozilla.org/show_bug.cgi?id=519928)
 
 ==Asset/Annotation List==
-* filter by user/tag
+* filter by user/tag (DONE)
 * show (image) annotations on thumb so people see 'where' the annotations are
 * ability to create annotation/asset ordered 'collections' 
 
@@ -44,13 +44,13 @@ Obviously, we'd be excited for others to work on the developing platform for fos
 * color annotations by user
 
 ==Discussions==
-* protected discussions
+* protected discussions (DONE)
 * students/regular users can start discussions on assets/annotations/projects
 
 ==Outside World==
 * publishing embeddable annotations to arbitrary places on the web (with &lt;iframe>)
 * bookmarklets
-** get more metadata from current sources (gdata, OpenUrl/COinS, oEmbed)
+** get more metadata from current sources (gdata, OpenUrl/COinS, oEmbed=DONE, unAPI=DONE)
 
 ==Easy Course Starting==
 * better collection admin
