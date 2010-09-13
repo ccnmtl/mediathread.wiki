@@ -1,0 +1,21 @@
+h2. Git
+
+MediaThread's development and deployment both use Git.  As you can see from the ".gitmodules" file, there are several dependencies.  Some of them are externally-developed Django apps ("modelversions":http://github.com/clones/django-modelversions and "threadedcomments":http://github.com/ericflo/django-threadedcomments ) while others are internally developed (but also open-source) projects simply there for code-separation:
+
+* "SherdJS":http://github.com/ccnmtl/SherdJS is all the javascript annotating code (separated so that it can be used on other non-Django platforms)
+* "django_courseaffils":http://github.com/ccnmtl/django_courseaffils is our 'group space' Django app.  This allows someone to select a course at the beginning and the user's environment is in that Course for the rest of the session.  If they are only in one course, then it automatically decorates the Django Request object with this course.
+
+h2. Environment
+
+MediaThread is a Django (1.1) project, and was created with a Paster "ccnmtldjango template":http://github.com/ccnmtl/ccnmtldjango
+It comes with virtualenv.py which keeps the python environment contained from centrally installed versions of python modules.
+
+h3. Getting Started
+
+# With Git 1.6.5+ (which supports the --recursive option to checkout sub-modules), run
+#* git clone --recursive git@github.com:ccnmtl/mediathread.git
+# cd mediathread
+# python bootstrap.py #creates virtualenv environment
+# createdb mediathread #creates a postgres database called "mediathread"
+# ./manage.py syncdb
+# ./manage runserver 0.0.0.0:8000
