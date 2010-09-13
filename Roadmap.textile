@@ -8,11 +8,11 @@ Obviously, we'd be excited for others to work on the developing platform for fos
 * Quicktime debugging (DONE)
 * Real Player support (DONE)
 * transcript support
-* Support http://openvault.wgbh.org/ video
-* refine discussions interface
+* Support http://openvault.wgbh.org/ video (DONE)
+* refine discussions interface (DONE*)
 
 *Extra*
-* ArtStor support (DONE)
+* ArtStor support (DONE*)
 * Gallery-view for assets in project essays
 * Iterate on UI for asset adding/viewing/navigation
 * &lt;video> tag support
