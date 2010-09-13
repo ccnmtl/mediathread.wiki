@@ -19,3 +19,20 @@ h3. Getting Started
 # createdb mediathread #creates a postgres database called "mediathread"
 # ./manage.py syncdb
 # ./manage runserver 0.0.0.0:8000
+
+h2. Basic Architecture
+
+There are not many signicant objects in the system:
+# Course ("django_courseaffils":http://github.com/ccnmtl/django_courseaffils)
+#* connected to a (django) Group for members, and another Group for faculty
+#* session-based course selection
+# Asset ("./assetmgr":http://github.com/ccnmtl/mediathread/blob/master/assetmgr/models.py ) represents a media object available on the web.
+#* connects to a specific Course (ForeignKey) 
+#* An asset has many Source urls
+#* has one TextField() for a metadata blob (in json)
+# SherdNote ("./djangosherd":http://github.com/ccnmtl/mediathread/blob/master/djangosherd/models.py ) an annotation referencing an Asset (and owned by a User)
+# Project ("./project":http://github.com/ccnmtl/mediathread/blob/master/projects/models.py ) an essay with a big TextField for the body
+#* also has participants for collaboration ( ManyToManyField(User) )
+#* embedded annotations are simply A-tags with class="materialCitation"
+# Discussion (threadedcomments)
+#* embedded annotations are done the same way here: A-tags with class="materialCitation"
