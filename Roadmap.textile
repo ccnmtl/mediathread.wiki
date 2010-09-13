@@ -17,6 +17,7 @@ Obviously, we'd be excited for others to work on the developing platform for fos
 * Iterate on UI for asset adding/viewing/navigation
 * &lt;video> tag support
 * private discussions (for professor feedback)
+* static demo (with saving in browser with HTML5)
 
 ==Fall==
 * improve class-from-scratch experience
