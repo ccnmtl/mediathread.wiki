@@ -2,7 +2,7 @@ The Columbia Center for New Media Teaching and Learning (CCNMTL) works on featur
 
 Obviously, we'd be excited for others to work on the developing platform for fostering deep analysis of image and video assets.
 
-==Summer==
+==Summer 2010==
 * Discussions (DONE)
 * Mediathread rebranding (DONE)
 * Quicktime debugging (DONE)
@@ -19,7 +19,7 @@ Obviously, we'd be excited for others to work on the developing platform for fos
 * private discussions (for professor feedback)
 * static demo (with saving in browser with HTML5)
 
-==Fall==
+==Fall 2010==
 * improve class-from-scratch experience
 * ?possible Geo support
 * import/export of projects
