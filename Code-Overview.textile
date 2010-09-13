@@ -44,4 +44,4 @@ h2. Deployment
 # apache/prod.conf
 # deploy_specific/settings.py
 #* copy from sample_deploy_specific_settings.py and edit 
-#* if you have templates or views, then make sure you add an __init__.py
+#* if you have templates or views, then make sure you add an <code>__init__.py</code>
