@@ -1,0 +1,20 @@
+h4. label
+** the key in the GET string for /save in mediathread
+** the label field in the assetmgr/models.py Source table
+** labels are presumed to have a semi-ordering, where, e.g. the presence of a video label will supercede an image label (the image is probably just a poster image).
+
+h4. assetview
+** a set of javascript that can handle certain mediatypes
+** will often be associated with a label, 
+** e.g. Flowplayer assetview supports flv_pseudo, mp4 (and other) media types
+
+h3. Glue Points
+* "assetmgr/models.py Asset.primary_labels":http://github.com/ccnmtl/mediathread/blob/master/assetmgr/models.py#L62
+** Add your <b>label</b> in order of primacy to others.  Earlier labels supercede later ones.
+* "templates/djangosherd/annotator_resources.html":http://github.com/ccnmtl/mediathread/blob/master/templates/djangosherd/annotator_resources.html
+** add any javascript files you create that need to be loaded for parsing, etc.
+** in the -example below-, this is <code>image/views/fsiviewer.js</code> and <code>image/annotators/fsiviewer.js</code>
+* "media/js/sherdjs/src/assets.js":http://github.com/ccnmtl/SherdJS/blob/master/src/assets.js
+** this is the glue for the 'generic asset'--you should create an instance of your assetview, like the other examples
+* "config/djangosherd.js DjangoSherd_adaptAsset(asset)":http://github.com/ccnmtl/SherdJS/blob/master/src/configs/djangosherd.js#L297
+** adapt your type by testing the existance of your label.  The 'asset.type' corresponds to the this.settings key in GenericAssetView (in assets.js)
