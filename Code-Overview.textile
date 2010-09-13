@@ -34,5 +34,6 @@ There are not many signicant objects in the system:
 # Project ("./project":http://github.com/ccnmtl/mediathread/blob/master/projects/models.py ) an essay with a big TextField for the body
 #* also has participants for collaboration ( ManyToManyField(User) )
 #* embedded annotations are simply A-tags with class="materialCitation"
-# Discussion (threadedcomments)
+#* Projects are versioned with "modelversions":http://github.com/clones/django-modelversions
+# Discussion ("threadedcomments":http://github.com/ericflo/django-threadedcomments)
 #* embedded annotations are done the same way here: A-tags with class="materialCitation"
