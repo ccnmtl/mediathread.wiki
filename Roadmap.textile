@@ -3,13 +3,13 @@ The Columbia Center for New Media Teaching and Learning (CCNMTL) works on featur
 Obviously, we'd be excited for others to work on the developing platform for fostering deep analysis of image and video assets.
 
 ==Summer==
-*Discussions (DONE)
-*Mediathread rebranding (DONE)
-*Quicktime debugging (DONE)
-*Real Player support (DONE)
-*transcript support
-*Support http://openvault.wgbh.org/ video
-*refine discussions interface
+* Discussions (DONE)
+* Mediathread rebranding (DONE)
+* Quicktime debugging (DONE)
+* Real Player support (DONE)
+* transcript support
+* Support http://openvault.wgbh.org/ video
+* refine discussions interface
 
 *Extra*
 * ArtStor support (DONE)
@@ -33,23 +33,23 @@ Obviously, we'd be excited for others to work on the developing platform for fos
 * annotations directly embeddable in project text ("waiting on firefox bug":https://bugzilla.mozilla.org/show_bug.cgi?id=519928)
 
 ==Asset/Annotation List==
-*filter by user/tag
-*show (image) annotations on thumb so people see 'where' the annotations are
-*ability to create annotation/asset ordered 'collections' 
+* filter by user/tag
+* show (image) annotations on thumb so people see 'where' the annotations are
+* ability to create annotation/asset ordered 'collections' 
 
 ==Full Asset View==
-*navigating/viewing multiple annotations on a single view
-*ajaxify annotating
-*color annotations by user
+* navigating/viewing multiple annotations on a single view
+* ajaxify annotating
+* color annotations by user
 
 ==Discussions==
-*protected discussions
-*students/regular users can start discussions on assets/annotations/projects
+* protected discussions
+* students/regular users can start discussions on assets/annotations/projects
 
 ==Outside World==
-*publishing embeddable annotations to arbitrary places on the web (with &lt;iframe>)
-*bookmarklets
+* publishing embeddable annotations to arbitrary places on the web (with &lt;iframe>)
+* bookmarklets
 ** get more metadata from current sources (gdata, OpenUrl/COinS, oEmbed)
 
 ==Easy Course Starting==
-*better collection admin
+* better collection admin
