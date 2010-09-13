@@ -20,7 +20,7 @@ h3. Getting Started
 # ./manage.py syncdb
 # ./manage runserver 0.0.0.0:8000
 
-h2. Basic Architecture
+h2. Schema
 
 There are not many signicant objects in the system:
 # Course ("django_courseaffils":http://github.com/ccnmtl/django_courseaffils)
