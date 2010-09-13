@@ -43,7 +43,7 @@ h2. Images
 *** smaller images are not included to avoid logos, etc.
 *** We also avoid images that have the word "logo" in their SRC or ID attributes.
 
-h2. Metadata
+h2(#metadata). Metadata
 
 We are interested in importing limited amounts of metadata to make available on the MediaThread asset page.  The other advantage to these standards is that they are more reliable for detecting video urls (e.g. even if someone hasn't clicked an image to play the video).
 
