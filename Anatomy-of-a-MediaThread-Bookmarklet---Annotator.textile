@@ -9,6 +9,7 @@ h4. assetview
 ** e.g. Flowplayer assetview supports flv_pseudo, mp4 (and other) media types
 
 h3. Glue Points
+
 Once you've made your viewer, you will need to let different parts of the code know about it.  Even though these won't do anything useful until you finish your annotator and the bookmarklet, you should connect them up first, so your code will work as you develop.
 
 * "assetmgr/models.py Asset.primary_labels":http://github.com/ccnmtl/mediathread/blob/master/assetmgr/models.py#L62
@@ -22,6 +23,7 @@ Once you've made your viewer, you will need to let different parts of the code k
 ** adapt your type by testing the existance of your label.  The 'asset.type' corresponds to the this.settings key in GenericAssetView (in assets.js)
 
 h3. AssetView
+
 The assetview is the code to create the DOM object that shows the asset, and provides the hooks necessary to focus and get the focus of an asset.  
 
 For video, a good example is: "sherdjs/src/video/views/realplayer.js":http://github.com/ccnmtl/SherdJS/blob/master/src/video/views/realplayer.js
@@ -41,12 +43,13 @@ For video, setState() and getState() should be handled by sherdjs/src/video/view
 * this.media.time()  #what is the current timecode in seconds?
 
 h3. Annotator
+
 If you are creating another video view, then this step is unnecessary, since an annotator can span multiple assetviews.  However, if you have a custom mediatype that needs to store different data in an annotation to re-focus the asset, then you need to make an annotator.
 
 # Glue the annotator javascript file into templates/djangosherd/annotator_resources.html
-# 
 
 h3. Bookmarklet
+
 The bookmarklet is one big file at:
 "sherdjs/src/bookmarklets/sherd.js":http://github.com/ccnmtl/SherdJS/blob/master/src/bookmarklets/sherd.js
 
