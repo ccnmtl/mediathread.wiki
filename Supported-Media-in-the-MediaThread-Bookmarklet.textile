@@ -1,0 +1,79 @@
+Supporting discovery of media on a web page is a daunting task.  Reasons for this include:
+# Many formats exist for video (and even images)
+# The way images and video are embedded into web sites varies greatly
+# Many web sites do not want you to embed their media into other sites.
+# distinguishing between images in headers/footers
+
+Despite this, we're committed to expanding support for as many web sites as possible.  If you're interested in including media at a certain site, and it's not working or faulty, please "submit an Issue":http://github.com/ccnmtl/mediathread/issues
+
+h1. Guidelines for Users
+
+* It helps the bookmarklet detect video if the video is playing
+
+h1. Currently supported media
+
+h2. Video
+* "Flowplayer":http://flowplayer.org/
+** Detection Requirements:
+*** must be an OBJECT tag.  If you embedded it with the flowplayer javascript, then it should be fine
+*** If you have several videos ordered to play, currently the bookmarklet will only discover the first one or try to figure out which one is playing.
+* YouTube
+** Strangely, we support YouTube embeds on other pages slightly better than the YouTube website itself.
+** The bookmarklet will bring in metadata available through "GDATA":http://code.google.com/apis/youtube/2.0/reference.html#Searching_for_videos including author and description
+** Detection Requirements:
+*** must be an EMBED tag with src="http://www.youtube.com/v/...."
+* RealPlayer
+** RealPlayer is very slow to buffer video and has a decreasing install base, so like the rest of the web, we discourage use of this format
+** Detection Requirements:
+*** For support on IE and other (better) browsers, you need both an EMBED tag inside a duplicate OBJECT tag
+*** The OBECT tag must have an attribute classid="clsid:CFCDAA03-8BE4-11cf-B84B-0020AFBBCCFA"
+*** The EMBED tag must have an attribute type="audio/x-pn-realaudio-plugin"
+* HTML5 video tag (experimental)
+** We have some experimental support for the video tag which assumes the format is ogg/theora.
+* FLVPlayer_Progressive.swf (a common SWF used to play flash .flv files)
+** Detection Requirements:
+*** must be an EMBED tag
+*** the flashvars attribute must have content which is "streamName=....." with the video url there.
+
+h2. Images
+
+* IMG tags
+** IMGs that have either width or height greater than 400 pixels are assumed to be 'interesting'
+** Detection Requirements:
+*** smaller images are not included to avoid logos, etc.
+*** We also avoid images that have the word "logo" in their SRC or ID attributes.
+
+h2. Metadata
+
+We are interested in importing limited amounts of metadata to make available on the MediaThread asset page.  The other advantage to these standards is that they are more reliable for detecting video urls (e.g. even if someone hasn't clicked an image to play the video).
+
+* "oEmbed.json":http://www.oembed.com/
+** oEmbed is a great standard but does not quite have what we need for annotating, which requires more information about how to seek in a video and know what part of a video is being played.  We support some extensions to oEmbed.json that we use on our own sites
+*** "Tiling URL patterns":http://dev.openlayers.org/docs/files/OpenLayers/Layer/XYZ-js.html#OpenLayers.Layer.OSM with xyztile:{url:XYZ_URL, width:WIDTH, height: HEIGHT}
+*** metadata:{Label1:[Value1, Value2, Value], Label2:[Value1]}
+** Detection Requirements:
+*** must have a LINK element on the page with type="application/json+oembed"
+*** the oEmbed URL must reside within the same security domain as the current page (if the oEmbed link is on a different server, then the bookmarklet cannot make an AJAX request)
+* "unAPI":http://unapi.info/specs/ with format="pbcore":http://pbcore.org/PBCore/PBCoreXMLSchema.html
+** purely a metadata standard, but that's OK.
+** Detection Requirements:
+*** must have LINK element with rel="unapi-server"
+*** currently, we only support the pages with a single ABBR[class="unapi-id"] element.
+*** current metadata items that we bring in:
+**** title, description, contributor, coverage, rightsSummary, subject, and publisher
+
+h2. Specific Websites
+
+* flickr.com
+** MediaThread uses "Flickr's javascript API":http://docs.jquery.com/Release:jQuery_1.2/Ajax#Cross-Domain_getJSON_.28using_JSONP.29 to get the largest image URL available and the metadata available to that image.
+* www.youtube.com
+** It's not always easy to figure out which video is playing (for example on channel pages), but we attempt to learn that and get the video thumbnail and title.
+** TODO: "HTML5 video":http://www.youtube.com/html5 is not yet supported, though the import may still work if you have flash installed, but are in youtube's "HTML5 mode"
+* library.artstor.org
+** The folks at artstor are working with us to make sure subscribers can embed ArtSTOR images into MediaThread.
+** User Instructions: 
+**#You do not need to log in to ARTstor to bring images into Mediathread.
+**#When you find an image you want to analyze in an ARTstor collection, click on its title (underneath its thumbnail). 
+**#A pop-up window will display the image's metadata. At this point, click on the Analyze w/Mediathread bookmarklet in your main browser window. The image will then load in Mediathread.
+* thlib.org
+** We support the images at http://www.thlib.org/places/monasteries/meru-nyingpa/murals/ which has a non-standard but consistant URL structure to retrieve image tiles for these high-resolution images.
