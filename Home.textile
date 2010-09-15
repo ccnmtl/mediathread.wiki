@@ -6,3 +6,4 @@ Please join us in our discussion group: "http://groups.google.com/group/mediathr
 Our [[Roadmap]]
 
 Currently [[Supported Media in the MediaThread Bookmarklet]]
+Site owners with unsupported content should checkout [[Getting Your Content Supported in MediaThread]]
