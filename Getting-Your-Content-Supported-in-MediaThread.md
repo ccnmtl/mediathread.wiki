@@ -6,7 +6,7 @@ However, assuming this is infeasible, we're always interested in supporting more
 ** Site
 *** thumb URL
 *** video URL
-**Javascript API
+** Javascript API
 *** pause, seek, play, get the current time, get the video duration
 *** set the size
 *** optionally, a shortcut to load a new resource without tearing down the HTML and building it back up.
