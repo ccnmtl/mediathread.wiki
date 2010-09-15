@@ -13,7 +13,10 @@ h1. Guidelines for Users
 h1. Currently supported media
 
 h2. Video
-* "Flowplayer":http://flowplayer.org/
+
+Generally, MediaThread performs much better with streaming video, so users can seek deep into the video without loading the entire video.
+
+* "Flowplayer":http://flowplayer.org/ v3.*
 ** Detection Requirements:
 *** must be an OBJECT tag.  If you embedded it with the flowplayer javascript, then it should be fine
 *** If you have several videos ordered to play, currently the bookmarklet will only discover the first one or try to figure out which one is playing.
@@ -22,14 +25,20 @@ h2. Video
 ** The bookmarklet will bring in metadata available through "GDATA":http://code.google.com/apis/youtube/2.0/reference.html#Searching_for_videos including author and description
 ** Detection Requirements:
 *** must be an EMBED tag with src="http://www.youtube.com/v/...."
+* HTML5 video tag (experimental)
+** We have some experimental support for the video tag.
+** The main issue with using the video tag is that no single video format is supported in all browsers.  Therefor, for cross-browser support, make sure to include h.264 and either WebM or ogg/theora.
+* Quicktime
+** Quicktime streaming is generally reliable, however the plugin can exhibit buggy behavior in some browsers, so Flash or HTML5 is preferred.
+** Detection Requirements:
+*** must be an OBJECT tag with classid="clsid:02BF25D5-8C17-4B23-BC80-D3488ABDDC6B" 
+*** the type must have 'quicktime' in it or the @src must end in ".mov"
 * RealPlayer
 ** RealPlayer is very slow to buffer video and has a decreasing install base, so like the rest of the web, we discourage use of this format
 ** Detection Requirements:
 *** For support on IE and other (better) browsers, you need both an EMBED tag inside a duplicate OBJECT tag
 *** The OBECT tag must have an attribute classid="clsid:CFCDAA03-8BE4-11cf-B84B-0020AFBBCCFA"
 *** The EMBED tag must have an attribute type="audio/x-pn-realaudio-plugin"
-* HTML5 video tag (experimental)
-** We have some experimental support for the video tag which assumes the format is ogg/theora.
 * FLVPlayer_Progressive.swf (a common SWF used to play flash .flv files)
 ** Detection Requirements:
 *** must be an EMBED tag
@@ -41,19 +50,12 @@ h2. Images
 ** IMGs that have either width or height greater than 400 pixels are assumed to be 'interesting'
 ** Detection Requirements:
 *** smaller images are not included to avoid logos, etc.
-*** We also avoid images that have the word "logo" in their SRC or ID attributes.
+*** We also avoid images that have the words "logo" in their SRC or ID attributes and images that are marked as header or footer images.
 
 h2(#metadata). Metadata
 
 We are interested in importing limited amounts of metadata to make available on the MediaThread asset page.  The other advantage to these standards is that they are more reliable for detecting video urls (e.g. even if someone hasn't clicked an image to play the video).
 
-* "oEmbed.json":http://www.oembed.com/
-** oEmbed is a great standard but does not quite have what we need for annotating, which requires more information about how to seek in a video and know what part of a video is being played.  We support some extensions to oEmbed.json that we use on our own sites
-*** "Tiling URL patterns":http://dev.openlayers.org/docs/files/OpenLayers/Layer/XYZ-js.html#OpenLayers.Layer.OSM with xyztile:{url:XYZ_URL, width:WIDTH, height: HEIGHT}
-*** metadata:{Label1:[Value1, Value2, Value], Label2:[Value1]}
-** Detection Requirements:
-*** must have a LINK element on the page with type="application/json+oembed"
-*** the oEmbed URL must reside within the same security domain as the current page (if the oEmbed link is on a different server, then the bookmarklet cannot make an AJAX request)
 * "unAPI":http://unapi.info/specs/ with format="pbcore":http://pbcore.org/PBCore/PBCoreXMLSchema.html
 ** purely a metadata standard, but that's OK.
 ** Detection Requirements:
@@ -61,6 +63,13 @@ We are interested in importing limited amounts of metadata to make available on 
 *** currently, we only support the pages with a single ABBR[class="unapi-id"] element.
 *** current metadata items that we bring in:
 **** title, description, contributor, coverage, rightsSummary, subject, and publisher
+* "oEmbed.json":http://www.oembed.com/
+** oEmbed is a great standard but does not quite have what we need for annotating, which requires more information about how to seek in a video and know what part of a video is being played.  We support some extensions to oEmbed.json that we use on our own sites
+*** "Tiling URL patterns":http://dev.openlayers.org/docs/files/OpenLayers/Layer/XYZ-js.html#OpenLayers.Layer.OSM with xyztile:{url:XYZ_URL, width:WIDTH, height: HEIGHT}
+*** metadata:{Label1:[Value1, Value2, Value], Label2:[Value1]}
+** Detection Requirements:
+*** must have a LINK element on the page with type="application/json+oembed"
+*** the oEmbed URL must reside within the same security domain as the current page (if the oEmbed link is on a different server, then the bookmarklet cannot make an AJAX request)
 
 h2. Specific Websites
 
