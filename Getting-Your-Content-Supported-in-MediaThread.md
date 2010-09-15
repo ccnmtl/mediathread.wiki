@@ -3,7 +3,7 @@ The easiest thing to do is publish content in already-supported formats/metadata
 However, assuming this is infeasible, we're always interested in supporting more content.  All content must, by nature, be capable of being embedded within another site (i.e. MediaThread) Besides that, these are the things we need in order to support content in MediaThread through a javascript API:
 
 * Video
-**Site
+** Site
 *** thumb URL
 *** video URL
 **Javascript API
