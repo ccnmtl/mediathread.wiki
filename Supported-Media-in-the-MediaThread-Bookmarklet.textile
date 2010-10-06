@@ -58,6 +58,7 @@ We are interested in importing limited amounts of metadata to make available on 
 
 * "unAPI":http://unapi.info/specs/ with format="pbcore":http://pbcore.org/PBCore/PBCoreXMLSchema.html
 ** purely a metadata standard, but that's OK.
+** a good example was our motivated support of "WGBH OpenVault":http://openvault.wgbh.org/
 ** Detection Requirements:
 *** must have LINK element with rel="unapi-server"
 *** currently, we only support the pages with a single ABBR[class="unapi-id"] element.
