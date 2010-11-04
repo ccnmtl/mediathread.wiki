@@ -13,7 +13,7 @@ It comes with virtualenv.py which keeps the python environment contained from ce
 h3. Getting Started
 
 # With Git 1.6.5+ (which supports the --recursive option to checkout sub-modules), run
-#* git clone --recursive git@github.com:ccnmtl/mediathread.git
+#* git clone --recursive git://github.com/ccnmtl/mediathread.git
 # cd mediathread
 # python bootstrap.py #creates virtualenv environment
 # createdb mediathread #creates a postgres database called "mediathread"
