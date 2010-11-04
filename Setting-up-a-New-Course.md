@@ -7,5 +7,6 @@ Setting up a course requires access to the ADMIN interface.  This means in Djang
 3. Faculty do not need any extra permissions.  All the permissions in the Django administration interface are for setting privileges WITHIN the ADMIN interface.  For staff who have access to this interface, it will determine which parts of the site they have access to the low-level you-should-know-what-you're-doing 'Manage' link peppered throughout the interface for administrators.
 
 NOTE: If you have developer resources, you can make this process more integrated with your institution.  The developer would:
+
 * Make a comparable file to http://github.com/ccnmtl/django_courseaffils/blob/master/courseaffils/columbia.py
 * In your deploy_specific/settings.py, set COURSEAFFILS_COURSESTRING_MAPPER equal to the CourseStringMapper from that file
