@@ -51,6 +51,7 @@ h2. Images
 ** Detection Requirements:
 *** smaller images are not included to avoid logos, etc.
 *** We also avoid images that have the words "logo" in their SRC or ID attributes and images that are marked as header or footer images.
+* Embedded "Zoomify":http://www.zoomify.com/ tiled images
 
 h2(#metadata). Metadata
 
@@ -92,7 +93,7 @@ h2. Specific Websites
 ** It's not always easy to figure out which video is playing (for example on channel pages), but we attempt to learn that and get the video thumbnail and title.
 ** TODO: "HTML5 video":http://www.youtube.com/html5 is not yet supported, though the import may still work if you have flash installed, but are in youtube's "HTML5 mode"
 * library.artstor.org
-** The folks at artstor are working with us to make sure subscribers can embed ArtSTOR images into MediaThread.
+** ArtStor subscribers, can import ArtStor images into MediaThread.
 ** User Instructions: 
 **#You do not need to log in to ARTstor to bring images into Mediathread.
 **#When you find an image you want to analyze in an ARTstor collection, click on its title (underneath its thumbnail). 
