@@ -71,6 +71,18 @@ We are interested in importing limited amounts of metadata to make available on 
 ** Detection Requirements:
 *** must have a LINK element on the page with type="application/json+oembed"
 *** the oEmbed URL must reside within the same security domain as the current page (if the oEmbed link is on a different server, then the bookmarklet cannot make an AJAX request)
+* "Microdata":http://dev.w3.org/html5/md/
+** Limited support uses two html attributes: @itemscope and @itemprop
+** For adding some simple metadata, MediaThread supports limited microdata support on embedded images
+*** One of the &lt;img> parent elements should have an itemscope="itemscope" attribute
+*** Any sub elements of that @itemscope element can have an @itemprop attribute where the text of the element is the value, or for &lt;img>, &lt;a> tags (and some others), the @src or @href attribute is the property.  As an example, title and author are set by the following HTML on the image foo.jpg:
+```
+   <div itemscope="itemscope">
+     <h2 itemprop="title">The Foo Image</h2>
+     <img src="foo.jpg" />
+     <b>Author:&lt;/b> <span itemprop="author">Schuyler</span>
+   </div>
+```
 
 h2. Specific Websites
 
