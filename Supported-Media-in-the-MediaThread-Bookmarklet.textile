@@ -84,8 +84,21 @@ We are interested in importing limited amounts of metadata to make available on 
      <b>Author:&lt;/b> <span itemprop="author">Schuyler</span>
    </div>
 ```
+* Table Microformat for Images
+** We've added experimental metadata support for images through a &lt;table> microformat so metadata can be added in contexts where authors do not have control of the underlying HTML (e.g. content management systems where HTML content or markdown is filtered).
+** Requirements:
+**# The &lt;img> parent must be a  &lt;td> cell element.
+**# The next table row must include the word "Metadata"
+**# The subsequent table rows must then include two columns, where the first column's text is the metadata key name, and the second column is the metadata key value.
+** An example:
 
-h2. Specific Websites
+|\2. !http://ccnmtl.columbia.edu/images/portfolio/thumbs/348.jpg(mediathread logo)! |
+|\2. Metadata |
+| author | Marc Raymond |
+| title | MediaThread logo |
+
+
+h2(#specific). Specific Websites
 
 * flickr.com
 ** MediaThread uses "Flickr's javascript API":http://docs.jquery.com/Release:jQuery_1.2/Ajax#Cross-Domain_getJSON_.28using_JSONP.29 to get the largest image URL available and the metadata available to that image.
