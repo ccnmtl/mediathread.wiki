@@ -44,7 +44,7 @@ Generally, MediaThread performs much better with streaming video, so users can s
 *** must be an EMBED tag
 *** the flashvars attribute must have content which is "streamName=....." with the video url there.
 
-h2(#images). Images
+h2(#wiki-images). Images
 
 * IMG tags
 ** IMGs that have either width or height greater than 400 pixels are assumed to be 'interesting'
