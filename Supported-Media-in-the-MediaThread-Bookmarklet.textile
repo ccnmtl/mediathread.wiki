@@ -12,7 +12,7 @@ h1. Guidelines for Users
 
 h1. Currently supported media
 
-h2. Video
+h2(#video). Video
 
 Generally, MediaThread performs much better with streaming video, so users can seek deep into the video without loading the entire video.
 
