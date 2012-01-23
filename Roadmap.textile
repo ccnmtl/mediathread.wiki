@@ -2,11 +2,33 @@ The Columbia Center for New Media Teaching and Learning (CCNMTL) works on featur
 
 Obviously, we'd be excited for others to work on the developing platform for fostering deep analysis of image and video assets.
 
+==Summer 2012==
+* Major UI overhaul:  sliding panels
+
+==Spring 2012==
+* Integration with Wardenclyffe video uploading at CU (DONE)
+* Bookmarklet compatibility with Vimeo and Kaltura (DONE)
+* Help standardization
+* Multi-course navigation (DONE)
+* Instructor management of "Source Media" (DONE)
+* Instructor management of "Publish to the World"
+
+==Fall 2011==
+* home page redesign (DONE)
+* AJAX annotation (DONE)
+
+==Summer 2011==
+* nomenclature user survey, standardization of terms (DONE)
+
+==Spring 2011==
+* assignments feature - response tracking (DONE)
+* instructor's dashboard (DONE)
+* multiple annotations view on individual item - images and video (DONE)
+
 ==Fall 2010==
 * improve class-from-scratch experience (DONE*)
 * ?possible Geo support
 * import/export of projects
-* ADD YOUR FEATURE HERE?
 
 ==Summer 2010==
 * Discussions (DONE)
@@ -39,9 +61,9 @@ Obviously, we'd be excited for others to work on the developing platform for fos
 * ability to create annotation/asset ordered 'collections' 
 
 ==Full Asset View==
-* navigating/viewing multiple annotations on a single view
-* ajaxify annotating
-* color annotations by user
+* navigating/viewing multiple annotations on a single view (DONE)
+* ajaxify annotating (DONE)
+* color annotations by user (DONE)
 
 ==Discussions==
 * protected discussions (DONE)
@@ -53,4 +75,4 @@ Obviously, we'd be excited for others to work on the developing platform for fos
 ** get more metadata from current sources (gdata, OpenUrl/COinS, oEmbed=DONE, unAPI=DONE)
 
 ==Easy Course Starting==
-* better collection admin
+* better collection admin (IN PROGRESS SPRING 2012)
