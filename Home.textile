@@ -7,3 +7,9 @@ Our [[Roadmap]]
 
 Currently [[Supported Media in the MediaThread Bookmarklet]]
 Site owners with unsupported content should checkout [[Getting Your Content Supported in MediaThread]]
+
+***
+
+Releases
+
+[[February 11, 2012 -- QA Release]]
