@@ -1,4 +1,3 @@
-## February 11, 2012 
 Unstable merge into master. All code changes for the most recent merge can be viewed here: [Mediathread Unstable Merge](https://github.com/ccnmtl/mediathread/commit/a4711643029ba8a750733e5fcd9cd820947b6be9) and here: [SherdJS Unstable Merge](https://github.com/ccnmtl/SherdJS/commit/4195373082d717c63bec495a229fbcd84db4615f)
 
 ### New Features
