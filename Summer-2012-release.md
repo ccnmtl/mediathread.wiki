@@ -1,5 +1,5 @@
-Release: Feburary 11, 2011
-Branch: sliding_content merged into master
+Release: Feburary 11, 2011<br />
+Branch: sliding_content merged into master<br />
 
 ## Overview
 Just in time for summer:  a new release of Mediathread is now live on production at Columbia University; now code developed for this release in the sliding_content branch has been merged.  
