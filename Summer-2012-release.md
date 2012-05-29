@@ -23,7 +23,7 @@ To update your database follow these steps:
 ./manage.py migrate structuredcollaboration 0001 --fake<br />
 
 ### Submodule minimization
-Mediathread now only contains the sherd.js submodule
+Mediathread now only contains the sherd.js submodule. Other submodules (django-modelversions, threadedcomments, etc.) are being accessed from library modules now.
 
 ### Lettuce Testing
 Integrated BDD test framework [Lettuce](http://lettuce.it/index.html). In conjunction with Selenium, we're working to develop a strong test suite. Instructions on how to run tests are [here](https://github.com/ccnmtl/mediathread/blob/master/docs/lettuce_tests.txt).
