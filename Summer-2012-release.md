@@ -22,6 +22,9 @@ To update your database follow these steps:
 ./manage.py migrate projects 0001 --fake<br />
 ./manage.py migrate structuredcollaboration 0001 --fake<br />
 
+### Flowplayer Upgraded
+We've updated our flowplayer installation to 3.2.9 to resolve a few bugs and to prepare for audio integration for our next release.
+
 ### Submodule minimization
 Mediathread now only contains the sherd.js submodule. Other submodules (django-modelversions, threadedcomments, etc.) are being accessed from library modules now.
 
