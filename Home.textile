@@ -12,4 +12,6 @@ Site owners with unsupported content should checkout [[Getting Your Content Supp
 
 Releases
 
+[[Summer 2012 Release]]
+
 [[Spring 2012 QA release]]
