@@ -1,4 +1,4 @@
-Release: Feburary 11, 2011<br />
+Release: May 29, 2012<br />
 Branch: sliding_content merged into master<br />
 
 ## Overview
