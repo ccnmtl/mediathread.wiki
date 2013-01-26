@@ -1,4 +1,4 @@
-The Fall 2012 release of Mediathread is set to launch at Columbia on August 28.   This release is on the august2012 branch, now live on github.  We will be conducting QA and addressing bugs leading up to the launch.  
+The Fall 2012 release of Mediathread launched on August 28.   This release is on the august2012 branch, now live on github.  We will be conducting QA and addressing bugs leading up to the launch.  
 
 This release's improvements include:
 
