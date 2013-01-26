@@ -8,6 +8,12 @@ Our [[Roadmap]]
 Currently [[Supported Media in the MediaThread Bookmarklet]]
 Site owners with unsupported content should checkout [[Getting Your Content Supported in MediaThread]]
 
+Plus, a few system notes
+
+* [[Anatomy-of-a-Media-Viewer]] - How a new javascript media viewer is constructed
+
+* [[Schema]] - A very basic schema overview
+
 ***
 
 Releases
