@@ -7,7 +7,7 @@ MediaThread's development and deployment both use Git.  As you can see from the 
 
 h2. Environment
 
-MediaThread is a Django (1.1) project, and was created with a Paster "ccnmtldjango template":http://github.com/ccnmtl/ccnmtldjango
+MediaThread is a Django (1.3.5) project, and was created with a Paster "ccnmtldjango template":http://github.com/ccnmtl/ccnmtldjango
 It comes with virtualenv.py which keeps the python environment contained from centrally installed versions of python modules.
 
 h3. Getting Started
