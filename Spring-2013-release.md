@@ -21,3 +21,5 @@ This release's improvements include:
 - pre-commit.py - As a Mediathread developer, you can help verify code quality by adding the pre-commit hook to your development environment. In Mediathread root, simply ln -s scripts/pre-commit.py .git/hooks/pre-commit.
 
 - Django 1.3.5 upgrade. May require an updated DATABASES definition in your local_settings.py file. See settings_test.py for an example.
+
+- A [Tastypie](http://tastypieapi.org/) - based api layer was introduced in this release to support the course migration feature. This api introduces two layers -- object authorization (items, selections, projects) and a common JSON rendering template for each object type. The long-term plan is substitute this single consistent layer for the many custom json renderings and authorization calls within the view classes.
