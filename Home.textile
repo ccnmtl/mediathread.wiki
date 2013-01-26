@@ -12,7 +12,9 @@ Site owners with unsupported content should checkout [[Getting Your Content Supp
 
 Releases
 
-[[Fall 2012 Release]] - Planned for August 28, 2012
+[[Spring 2013 Release]] - Completed January 19, 2013
+
+[[Fall 2012 Release]] - Completed August 28, 2012
 
 [[Summer 2012 Release]] &mdash; Completed May 29, 2012
 
