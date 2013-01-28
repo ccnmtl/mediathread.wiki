@@ -18,7 +18,7 @@ This release's improvements include:
 
 - Infrastructure - Continued emphasis on coding standards and testing. The Mediathread python codebase is now flake8 compliant and passes django code validation. The existing doctests and unit tests were reviewed for accuracy and additional unit tests were implemented for existing and new functionality. Javascript is passed through a JSHint filter. The harvest/selenium test infrastructure also continues to grow and is integral to ensure a quality product is released.
 
-- pre-commit.py - As a Mediathread developer, you can help verify code quality by adding the pre-commit hook to your development environment. In Mediathread root, simply ln -s scripts/pre-commit.py .git/hooks/pre-commit.
+- pre-commit.py - As a Mediathread developer, you can help verify code quality by adding the pre-commit hook to your development environment. In Mediathread root, simply ln -s ../../scripts/pre-commit.py .git/hooks/pre-commit.
 
 - Django 1.3.5 upgrade. May require an updated DATABASES definition in your local_settings.py file. See settings_test.py for an example.
 
