@@ -2,13 +2,8 @@ Supporting discovery of media on a web page is a daunting task.  Reasons for thi
 # Many formats exist for video (and even images)
 # The way images and video are embedded into web sites varies greatly
 # Many web sites do not want you to embed their media into other sites.
-# distinguishing between images in headers/footers
 
 Despite this, we're committed to expanding support for as many web sites as possible.  If you're interested in including media at a certain site, and it's not working or faulty, please "submit an Issue":http://github.com/ccnmtl/mediathread/issues
-
-h1. Guidelines for Users
-
-* It helps the bookmarklet detect video if the video is playing
 
 h1. Currently supported media
 
@@ -43,6 +38,14 @@ Generally, MediaThread performs much better with streaming video, so users can s
 ** Detection Requirements:
 *** must be an EMBED tag
 *** the flashvars attribute must have content which is "streamName=....." with the video url there.
+* Vimeo
+** Detection Requirements
+*** The bookmarklet can pull in any video on vimeo.com or embedded on an external site using the Moogaloop player sytax
+*** The bookmarklet looks for an object with clsid:D27CDB6E-AE6D-11cf-96B8-444553540000 and the fragment "moogaloop" in the object's value.
+* Kaltura
+** Detection Requirements
+*** The bookmarklet can pull in any video served in a Kaltura player assuming there is no access control/DRM issues.
+*** The bookmarklet looks for an object with clsid:D27CDB6E-AE6D-11cf-96B8-444553540000 and the fragment "kaltura" in the object's value.
 
 h2(#wiki-images). Images
 
