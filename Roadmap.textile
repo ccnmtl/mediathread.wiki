@@ -2,6 +2,34 @@ The Columbia Center for New Media Teaching and Learning (CCNMTL) works on featur
 
 Obviously, we'd be excited for others to work on the developing platform for fostering deep analysis of image and video assets.
 
+==Spring 2014==
+* Composition export
+* Search improvements
+* Modular bookmarklet
+
+==Fall 2013==
+* Prioritized tags support
+* Improved bookmarklet flow (stay on site / go to Mediathread option)
+* Addressable views
+* Admin improvements
+* Django 1.4.5 upgrade
+* Scalar compatibility R&D
+
+==Summer 2013==
+* Improved sorting on home page
+* mp3 audio bookmarklet support
+
+==Spring 2013==
+* Home page redesign, site tour
+* Course migration feature
+* Consolidation of Instruction Dashboard features into Settings nav bar
+* flake8 compliance, Django code validation, further selenium test support
+
+==Fall 2012==
+* Annotation visibility toggle for instructors
+* In-place annotation in composition space
+* Improved UI for collections and item annotation interface
+
 ==Summer 2012==
 * Major UI overhaul:  sliding panels
 
