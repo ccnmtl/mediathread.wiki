@@ -4,7 +4,7 @@ Obviously, we'd be excited for others to work on the developing platform for fos
 
 ==Spring 2014==
 * Composition export / OAC compliance
-* Search improvements
+* Search box
 * Modular bookmarklet
 * Research version of Mediathread
 
@@ -18,6 +18,9 @@ Obviously, we'd be excited for others to work on the developing platform for fos
 
 ==Summer 2013==
 * Improved sorting on home page
+* Assignment due date field added to Save feature
+* Columbia University Academic Commons bookmarklet support
+* Google Art Project bookmarklet support
 * mp3 audio bookmarklet support
 
 ==Spring 2013==
@@ -35,27 +38,27 @@ Obviously, we'd be excited for others to work on the developing platform for fos
 * Major UI overhaul:  sliding panels
 
 ==Spring 2012==
-* Integration with Wardenclyffe video uploading at CU (DONE)
-* Bookmarklet compatibility with Vimeo and Kaltura (DONE)
+* Integration with Wardenclyffe video uploading at CU
+* Bookmarklet compatibility with Vimeo and Kaltura
 * Help standardization
-* Multi-course navigation (DONE)
-* Instructor management of "Source Media" (DONE)
+* Multi-course navigation
+* Instructor management of "Source Media"
 * Instructor management of "Publish to the World"
 
 ==Fall 2011==
-* home page redesign (DONE)
-* AJAX annotation (DONE)
+* home page redesign
+* AJAX annotation
 
 ==Summer 2011==
-* nomenclature user survey, standardization of terms (DONE)
+* nomenclature user survey, standardization of terms
 
 ==Spring 2011==
-* assignments feature - response tracking (DONE)
-* instructor's dashboard (DONE)
-* multiple annotations view on individual item - images and video (DONE)
+* assignments feature - response tracking
+* instructor's dashboard
+* multiple annotations view on individual item - images and video 
 
 ==Fall 2010==
-* improve class-from-scratch experience (DONE*)
+* improve class-from-scratch experience 
 * ?possible Geo support
 * import/export of projects
 
