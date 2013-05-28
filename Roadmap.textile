@@ -3,9 +3,10 @@ The Columbia Center for New Media Teaching and Learning (CCNMTL) works on featur
 Obviously, we'd be excited for others to work on the developing platform for fostering deep analysis of image, audio, and video assets.
 
 ==Spring 2014==
-* Composition export
+* Composition export / OAC compliance
 * Search improvements
 * Modular bookmarklet
+* Research version of Mediathread
 
 ==Fall 2013==
 * Prioritized tags support
