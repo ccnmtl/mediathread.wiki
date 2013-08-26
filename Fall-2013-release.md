@@ -36,7 +36,7 @@ Note: We are using the excellent [Select2 jQuery Plugin](http://ivaynberg.github
 4. Verify the server
     * ./manage.py runserver
 
-5. Possibly update the COMPRESS_ROOT settings in local_settings.py. If you receive an UncompressableFileError exception:
+5. Possibly update the COMPRESS_ROOT settings in local_settings.py if you receive an UncompressableFileError exception:
 > 'css/print.css' could not be found in the COMPRESS_ROOT '/Users/sdreher/workspace/media'.
 
     then add the full path to your local_settings
