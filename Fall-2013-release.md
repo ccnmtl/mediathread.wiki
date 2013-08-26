@@ -18,11 +18,31 @@ Note: We are using the excellent [Select2 jQuery Plugin](http://ivaynberg.github
 * Enhanced help for Collection & Items Views.
 
 ###Infrastructure
-* Django 1.4.6 upgrade
+* Django 1.3.7 > Django 1.4.6. 
 * All submodules deprecated. [SherdJS](https://github.com/ccmtl/sherdjs/) is now packaged and exploded at bootstrap time.
 * Selenium tests now pass in headless mode.
+* We have moved away from Javascript minification in favor of [Django Compressor](http://django-compressor.readthedocs.org/). 
 
+###Upgrade notes
+1. Due to the extensive directory changes required for Django 1.4.6, we recommend you install this code into a **fresh directory**.
 
+2. After the code pull, please complete:
+    * ./bootstrap.py
+    * ./manage.py migrate
+
+3. Run the unit tests
+    * ./manage.py jenkins
+
+4. Verify the server
+    * ./manage.py runserver
+
+5. Possibly update the COMPRESS_ROOT settings in local_settings.py. If you receive an UncompressableFileError exception:
+> 'css/print.css' could not be found in the COMPRESS_ROOT '/Users/sdreher/workspace/media'.
+
+    then add the full path to your local_settings
+
+    > COMPRESS_ROOT = '/Users/sdreher/workspace/mediathread/media'
+ 
 
 
 
