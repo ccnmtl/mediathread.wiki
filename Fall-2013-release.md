@@ -24,7 +24,7 @@ Note: We are using the excellent [Select2 jQuery Plugin](http://ivaynberg.github
 * We have moved away from Javascript minification in favor of [Django Compressor](http://django-compressor.readthedocs.org/). 
 
 ###Upgrade notes
-1. Due to the extensive directory changes required for Django 1.4.6, we recommend you install this code into a **fresh directory**.
+1. Due to the extensive directory changes required for Django 1.4.6, we recommend you install this code into a **fresh directory**. Do not forget to stash any locally modified files.
 
 2. After the code pull, please complete:
     * ./bootstrap.py
