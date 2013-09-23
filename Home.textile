@@ -19,8 +19,8 @@ Plus, a few system notes
 RELEASES
 
 [[Fall 2013 Release]] - Completed August 28, 2013
-* [[v2013_Fall1]] - Completed September 3rd  
-* [[v2013_Fall2]] - Scheduled September 23rd  
+* [[Fall 2013 Release Patch 1]] - Completed September 3rd  
+* [[Fall 2013 Release Patch 2]] - Scheduled September 23rd  
 
 [[Summer 2013 Release]] - Completed May 25, 2013
 
