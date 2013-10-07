@@ -18,6 +18,8 @@ Plus, a few system notes
 
 RELEASES
 
+[[Spring 2014 Release]] - Schedule January 13, 2014
+
 [[Fall 2013 Release]] - Completed August 28, 2013
 * [[Fall 2013 Release Patch 1]] - Completed September 3rd  
 * [[Fall 2013 Release Patch 2]] - Completed September 26th
