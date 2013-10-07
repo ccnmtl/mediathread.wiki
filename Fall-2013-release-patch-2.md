@@ -1,4 +1,4 @@
-_tag: v2013_Fall.3_
+_tag: v2013_Fall.3
 
 #####Flowplayer configuration
 Mediathread instantiates a Flowplayer .swf to play many video flavors. Flowplayer now requires you to have a local installation and will not allow you to serve the player off their site. The default (very old) Flowplayer swf reference has been removed in settings_shared.py. And, Flowplayer is now fully configured via your deploy_specific/settings.py or a local_settings.py file. See [README](https://github.com/ccnmtl/mediathread/blob/master/README.markdown)  for more info.
