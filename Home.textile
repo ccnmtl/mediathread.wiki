@@ -24,6 +24,7 @@ RELEASES
 * [[Fall 2013 Release Patch 1]] - Completed September 3rd  
 * [[Fall 2013 Release Patch 2]] - Completed September 26th
 * [[Fall 2013 Release Patch 3]] - Completed October 1st
+* [[Fall 2013 Release Patch 4]] - Expected October 21
 
 [[Summer 2013 Release]] - Completed May 25, 2013
 
