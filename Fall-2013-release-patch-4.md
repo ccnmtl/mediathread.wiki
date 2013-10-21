@@ -5,3 +5,6 @@ Changeable elements were included in compress js blocks. Resolving.
 
 #####Vimeo API updated
 Tweaking seek behavior to account for Vimeo API updates.
+
+#####ARTStor integration
+Updated to accommodate new ARTstor url structure
