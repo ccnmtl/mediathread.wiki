@@ -3,15 +3,15 @@ _tag: v2015_Spring_
 ###Spring 2014 Release 
 
 ###Features
-* Self-registration. Mediathread users accessing http://mediathread.ccnmtl.columbia.edu can now register and access a Mediathread Guest Sandbox. This feature was designed to ease the on-ramp for potential Mediathread clients.
+* Self-registration. Visitors to http://mediathread.info can now register for and immediately access a Mediathread Guest Sandbox. Once in the sandbox, guests can experiment with features on the 'student' level. This new self-registration was designed to ease the on-ramp for potential Mediathread users.
 
 * Change password. Guest users can now recover and change their passwords.
 
-* Item Visibility toggles. Instructors can now choose to disallow peer item viewing, in addition to peer selection viewing.
+* Item Visibility toggles. By default, students in a class are able to see each other's items and selections. Instructors can now choose to disallow the ability of students in a class to see each other's items in the Collections interface, as well as selections made by other students on individual items.
 
 * Flowplayer upgrade for HTML5 browser compatibility.
 
-* Homepage "From Your Instructor" title is now configurable via the Manage / Settings menu item.
+* Instructors many new configure the "From Your Instructor" title via the Manage / Settings menu item.
 
 * TinyMCE upgrade to resolve compatibility bugs with IE.
 
