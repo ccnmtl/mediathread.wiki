@@ -19,7 +19,7 @@ _tag: v2015_Spring_
 
 ###Infrastructure
 * Django 1.6 upgrade.
-* Flowplayer Upgrade
+* Flowplayer Upgrade. IMPORTANT: This release requires a Flowplayer5 installation alongside the Flowplayer Flash installation. Please review the README file for full configuration instructions.
 
 ###Upgrading
 
@@ -30,7 +30,4 @@ _tag: v2015_Spring_
 * ./manage.py migrate --settings=mediathread.settings_<env>
 
 * ./manage.py jenkins  # full unit test run
-
-* This release also requires a Flowplayer5 installation alongside the Flowplayer Flash installation. Please review the README file for full configuration instructions.
-
 
