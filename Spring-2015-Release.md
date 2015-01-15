@@ -3,7 +3,7 @@ _tag: v2015_Spring_
 ###Spring 2014 Release 
 
 ###Features
-* Self-registration. Visitors to http://mediathread.info can now register for and immediately access a Mediathread Guest Sandbox. Once in the sandbox, guests can experiment with features on the 'student' level. This new self-registration was designed to ease the on-ramp for potential Mediathread users.
+* Self-registration. Visitors to http://mediathread.ccnmtl.columbia.edu can now register for and immediately access a Mediathread Guest Sandbox. Once in the sandbox, guests can experiment with features on the 'student' level. This new self-registration was designed to ease the on-ramp for potential Mediathread users.
 
 * Change password. Guest users can now recover and change their passwords.
 
