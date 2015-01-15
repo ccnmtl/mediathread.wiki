@@ -19,6 +19,7 @@ _tag: v2015_Spring_
 
 ###Infrastructure
 * Django 1.6 upgrade.
+* Flowplayer Upgrade
 
 ###Upgrading
 
@@ -29,3 +30,9 @@ _tag: v2015_Spring_
 * ./manage.py migrate --settings=mediathread.settings_<env>
 
 * ./manage.py jenkins  # full unit test run
+
+* This release also requires you to have an additional copy of the Flowplayer binaries available on your servers. Specify the additional server url in the settings file. Example:
+FLOWPLAYER_HTML5_LOCATION = "http://<domain>/flowplayer-5.5.0/flowplayer.min.js"
+
+
+
