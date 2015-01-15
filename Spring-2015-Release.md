@@ -9,9 +9,9 @@
 
 * Item Visibility toggles. By default, students in a class are able to see each other's items and selections. Instructors can now choose to disallow the ability of students in a class to see each other's items in the Collections interface, as well as selections made by other students on individual items.
 
-* Flowplayer upgrade for HTML5 browser compatibility.
+* Flowplayer5 upgrade to serve videos in the latest HTML5 standard.
 
-* Instructors many new configure the "From Your Instructor" title via the Manage / Settings menu item.
+* Instructors many now configure the "From Your Instructor" title via the Manage / Settings menu item.
 
 * TinyMCE upgrade to resolve compatibility bugs with IE.
 
