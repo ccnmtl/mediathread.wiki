@@ -1,4 +1,4 @@
-_tag: v2015_Spring_
+# _tag: v2015_Spring_
 
 ###Spring 2014 Release 
 
@@ -19,7 +19,8 @@ _tag: v2015_Spring_
 
 ###Infrastructure
 * Django 1.6 upgrade.
-* Flowplayer Upgrade. IMPORTANT: This release requires a Flowplayer5 installation alongside the Flowplayer Flash installation. Please review the README file for full configuration instructions.
+* Flowplayer Upgrade.
+   * **IMPORTANT**: This release requires a Flowplayer5 installation alongside the Flowplayer Flash installation. Please review the README file for full configuration instructions.
 
 ###Upgrading
 
