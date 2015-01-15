@@ -1,4 +1,4 @@
-_tag: v2015_Spring_
+_tag: 2015.spring.0_
 
 ###Spring 2014 Release 
 
@@ -19,8 +19,11 @@ _tag: v2015_Spring_
 
 ###Infrastructure
 * Django 1.6 upgrade.
+
 * Flowplayer Upgrade.
    * **IMPORTANT**: This release requires a Flowplayer5 installation alongside the Flowplayer Flash installation. Please review the README file for full configuration instructions.
+
+* Formalized release notation as year.season.release. The initial release for a season is alway noted as 0, subsequent release increment that trailing number. For example, this release is tagged 2015.spring.0.
 
 ###Upgrading
 
