@@ -31,8 +31,6 @@ _tag: v2015_Spring_
 
 * ./manage.py jenkins  # full unit test run
 
-* This release also requires you to have an additional copy of the Flowplayer binaries available on your servers. Specify the additional server url in the settings file. Example:
-FLOWPLAYER_HTML5_LOCATION = "http://<domain>/flowplayer-5.5.0/flowplayer.min.js"
-
+* This release also requires a Flowplayer5 installation alongside the Flowplayer Flash installation. Please review the README file for full configuration instructions.
 
 
