@@ -24,11 +24,8 @@ _tag: v2015_Spring_
 
 ###Upgrading
 
-* Complete a fresh source pull or merge the new code directly into a branched version of your source base.
+* Complete a fresh source pull or merge the new code directly into a forked version of the Mediathread code base.
 
-* ./bootstrap.py
+* make clean
 
-* ./manage.py migrate --settings=mediathread.settings_<env>
-
-* ./manage.py jenkins  # full unit test run
-
+* make
