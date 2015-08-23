@@ -13,7 +13,7 @@ Mediathread users can now upload videos directly from their mobile phones.
 Continued effort to integrate onomy.org into the Mediathread vocabulary infrastructure.
 
 #####TinyMCE
-* Resolved various issues related to TinyMCE / popup selection view in the project editing space.
+Resolved various issues related to TinyMCE / popup selection view in the project editing space.
 
 ###Infrastructure
 #####Mustache 2
