@@ -15,7 +15,7 @@ Resolved various issues related to TinyMCE / popup selection view in the project
 
 ###Infrastructure
 #####Mustache 2
-The client-side templating engine has been upgraded to[Mustache 2](https://github.com/janl/mustache.js).
+The client-side templating engine has been upgraded to [Mustache 2](https://github.com/janl/mustache.js).
 
 #####Django
 Django library upgraded to 1.7.10. The 1.8 migration should be coming in the next few weeks.
