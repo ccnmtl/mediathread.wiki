@@ -1,7 +1,5 @@
 _tag: 2015.fall.0_
 
-###Fall 2015 Release 
-
 ###Features
 #####Selection Assignment
 The selection assignment offers instructors a way to focus a student's attention on a single item in the course collection. Instructors can request students add one or more selections to a selected image or video. Assignment responses can be shared with the instructor, with other students who have submitted or to the entire class.
