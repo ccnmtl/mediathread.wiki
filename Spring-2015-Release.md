@@ -1,6 +1,6 @@
 _tag: 2015.spring.0_
 
-###Spring 2014 Release 
+###Spring 2015 Release 
 
 ###Features
 * Self-registration. Visitors to http://mediathread.ccnmtl.columbia.edu can now register for and immediately access a Mediathread Guest Sandbox. Once in the sandbox, guests can experiment with features on the 'student' level. This new self-registration was designed to ease the on-ramp for potential Mediathread users.
