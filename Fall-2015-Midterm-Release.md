@@ -8,5 +8,8 @@ _tag: 2015.fall.1.1_
 
 ###Infrastructure
 
-#####Django 1.8 Upgrade
-#####Mustache 2 client-side template upgrade completed
+#####Django
+Django library upgraded to 1.8.
+
+#####Mustache 2
+The client-side templating engine has been upgraded to [Mustache 2](https://github.com/janl/mustache.js). All pages are now converted.
