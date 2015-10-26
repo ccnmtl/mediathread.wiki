@@ -18,7 +18,7 @@ Plus, a few system notes
 
 ***
 
-PAST RELEASES
+RELEASES
 
 [[Fall 2015 Midterm Release]] - Scheduled October 21, 2015
 
