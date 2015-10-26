@@ -14,7 +14,7 @@ Site owners with unsupported content should check out [[Getting Your Content Sup
 
 Plus, a few system notes
 
-* [[LTI Integration]]
+* [[LTI Integration]] (beta)
 
 * [[Anatomy-of-a-Media-Viewer]] - How a new javascript media viewer is constructed
 
