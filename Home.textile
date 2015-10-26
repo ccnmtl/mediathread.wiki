@@ -5,10 +5,12 @@ Learn more about the Mediathread project: "http://mediathread.info":http://media
 Follow us on twitter to track new releases: "http://twitter.com/CUmediathread":http://twitter.com/CUmediathread
 Please join us in our discussion group: "http://groups.google.com/group/mediathread":http://groups.google.com/group/mediathread
 
+***
+
 Our [[Roadmap]]
 
 Currently [[Supported Media in the MediaThread Bookmarklet]]
-Site owners with unsupported content should checkout [[Getting Your Content Supported in MediaThread]]
+Site owners with unsupported content should check out [[Getting Your Content Supported in MediaThread]]
 
 Plus, a few system notes
 
