@@ -1,5 +1,5 @@
-# EdX
+### EdX
 
-# Canvas
+### Canvas
 
-# Moodle
+### Moodle
