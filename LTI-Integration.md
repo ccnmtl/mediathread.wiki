@@ -1,9 +1,9 @@
 ### EdX
 #### Launch Configuration
-#### Editor Integration
+##### Editor Integration
 
 ### Canvas
-#### Launch Configuration
+##### Launch Configuration
 
 ### Moodle
-#### Launch Configuration
+##### Launch Configuration
