@@ -1,7 +1,7 @@
 (coming soon)
 
 ### EdX
-#### Launch Configuration
+##### Launch Configuration
 ##### Editor Integration
 
 ### Canvas
