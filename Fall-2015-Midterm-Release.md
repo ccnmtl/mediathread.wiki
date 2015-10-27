@@ -3,7 +3,7 @@ _tag: 2015.fall.1.1_
 ###Features
 
 #####Chrome Bookmark Extension & Bookmarklet Upgrade
-We're anticipating that a new web standard called [Content Security Policy](https://en.wikipedia.org/wiki/Content_Security_Policy) will affect the stability of Mediathread's bookmarklet. This security concept allows websites and web browsers to prevent our bookmarklet's code from being loaded. This has necessitated us to come up with an alternative to the bookmarklet via browser extensions.
+We're anticipating that a new web standard called [Content Security Policy](https://en.wikipedia.org/wiki/Content_Security_Policy) will affect the stability of Mediathread's bookmarklet. This security concept allows websites and web browsers to prevent our bookmarklet's code from being loaded. We're planning on working around this limitation via browser extensions.
 This release of Mediathread includes links to our [Chrome extension](https://github.com/ccnmtl/mediathread-chrome), which is also available from the [Chrome Web Store](https://chrome.google.com/webstore/detail/mediathread/gambcgmmppeklfmbahomokogelnaffbi).
 
 In addition, this release includes a new version of our bookmarklet that is aware of Content-Security-Policy. The new bookmarklet provides appropriate steps to users when our code gets blocked by CSP.
