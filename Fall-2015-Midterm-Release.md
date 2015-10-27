@@ -9,6 +9,7 @@ This release of Mediathread includes links to our [Chrome extension](https://git
 In addition, this release includes a new version of our bookmarklet that is aware of Content-Security-Policy. The new bookmarklet provides appropriate steps to users when our code gets blocked by CSP.
 
 #####Scalar Export
+_tbd_
 
 #####LTI Integration Hooks (beta)
 Mediathread now can be launched via LTI from three major LMS systems (EdX, Canvas and Moodle). Users are found or created automagically via email address or hashed username (consumer key + lms username). Users are placed into a Mediathread course via a custom_group parameter configured in the LMS that maps to a course's primary group name.
