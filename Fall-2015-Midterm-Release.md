@@ -18,7 +18,7 @@ Mediathread now can be launched via LTI from three major LMS systems (EdX, Canva
 
 In EdX, Mediathread also supports editor button integration to allow item and selection embedding in LMS assignments and discussions.
 
-for more information, see [LTI Integration](https://github.com/ccnmtl/mediathread/wiki/LTI-Integration) 
+For information on how to integrate your LMS with Mediathread, see [LTI Integration](https://github.com/ccnmtl/mediathread/wiki/LTI-Integration) 
 
 [Susan Dreher](https://github.com/sdreher/) from the [Columbia Center for Teaching & Learning](http://ctl.columbia.edu) completed this implementation.
 
