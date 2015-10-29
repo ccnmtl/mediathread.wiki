@@ -12,14 +12,15 @@ In the Canvas platform, Mediathread also supports editor button integration to a
 ### Secrets
 The LMS Consumer authenticates to Mediathread via a shared consumer key and secret. 
 
-`PYLTI_CONFIG = {`  
-    `'consumers': {`  
-        `'consumer_key': {`  
-            `'secret': 'secret_key'`  
-        `}`  
-    `}`  
-`}`  
-
+```python
+PYLTI_CONFIG = {
+    'consumers': {
+        '_consumer_key_': {
+            'secret': '_secret_key_'
+        }
+    }
+}
+```
 ### EdX
 ##### Launch Configuration
 ##### Editor Integration
