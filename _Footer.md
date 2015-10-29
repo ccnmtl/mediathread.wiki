@@ -1,1 +1,1 @@
-<img src="https://edblogs.columbia.edu/ctl/files/2015/07/logo-ctl-web-1f2lgi8.png" style="height: 44px; width: auto; background-color: white"/>
+ 
