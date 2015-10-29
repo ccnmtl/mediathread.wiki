@@ -7,13 +7,11 @@ _in progress_
 A user logged into a configured LTI consumer can now seamlessly launch and login to Mediathread via an embedded module or sidebar link. The user's existing Mediathead account will be looked up via e-mail address. Or, if the user is new to Mediathread, an LMS-specific account will be created via an auto-generated username (based on a hashed LTI consumer key and username). The user will be placed into a Mediathread course based on a configured parameter passed by the LTI consumer.
 
 ### Extended integration
-In the EdX platform, Mediathread also supports editor button integration to allow item and selection embedding in assignments and discussions.
-
-
-
+In the Canvas platform, Mediathread also supports editor button integration to allow item and selection embedding in assignments and discussions.
 
 ### EdX
 ##### Launch Configuration
+1. 
 ##### Editor Integration
 
 ### Canvas
