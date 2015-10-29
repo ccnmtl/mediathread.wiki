@@ -20,6 +20,9 @@ For information on how to integrate your LMS with Mediathread, see [LTI Integrat
 
 [Susan Dreher](https://github.com/sdreher/) from the [Columbia Center for Teaching & Learning](http://ctl.columbia.edu) completed this implementation.
 
+#####Assignment Response Visibility
+Last semester's launch of the Selection Assignment added the ability for an instructor to limit the visibility of student responses. Instructors could choose to allow students to see each other's submitted work: always, never, or on submit of their own response. The assignment response visibility feature is now extended to composition assignments.
+
 ###Infrastructure
 
 #####Django
