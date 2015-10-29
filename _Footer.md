@@ -1,0 +1,1 @@
+![Columbia Center for Teaching & Learning](https://edblogs.columbia.edu/ctl/files/2015/07/logo-ctl-web-1f2lgi8.png)
