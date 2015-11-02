@@ -21,14 +21,19 @@ PYLTI_CONFIG = {
     }
 }
 ```
-### EdX
+
+### Blackboard
 ##### Launch Configuration
-##### Editor Integration
 
 ### Canvas
 ##### Launch Configuration
 1. Login to your Canvas course.
 2. 
+
+### EdX
+##### Launch Configuration
+##### Editor Integration
+
 
 ### Moodle
 ##### Launch Configuration
