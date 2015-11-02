@@ -24,7 +24,7 @@ Plus, a few system notes
 
 RELEASES
 
-[[Fall 2015 Midterm Release]] - Scheduled October 21, 2015
+[[Fall 2015 Midterm Release]] - Completed November 2, 2015
 
 [[Fall 2015 Release]] - Completed August 25, 2015
 
