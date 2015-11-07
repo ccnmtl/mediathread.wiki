@@ -33,11 +33,9 @@ PYLTI_CONFIG = {
 
 ## Configuring Your LMS
 ### Blackboard
-##### Launch Configuration
 _coming soon_
 
 ### Canvas
-##### Configuration
 1. Login and navigate to your Canvas course.
 2. Click the **Settings** link on the left-hand sidebar.
 3. Click the Apps tab
@@ -58,11 +56,26 @@ In the Custom fields area, enter the following. One custom field per line.
 Mediathread will now be available on the left-hand sidebar. And, a Mediathread icon will display in the Canvas composition editor for discussions, assignments and assignment responses. Items and selections can be embedded in any written material
 
 ### EdX
-##### Launch Configuration
+1. Login to EdX and access your course.
+2. In the top menu, click Settings > Advanced Settings
+3. In the Advanced Module List, verify or add: "lti" to the array
+4. In the LTI Passports section, add: `"lti_mediathread:_consumer_key:_secret_key",`  
+5. Return to the main course page.
+6. In a existing or new unit, choose to add a new component > advanced > LTI.
+7. Click Edit and configure the Mediathread interaction.
+* Button Name: Launch
+* Add Custom Parameter: course_group=the_course_group_name
+* Display Name: Mediathread
+* LTI ID: lti_mediathread
+* Open In New Page: True
+* LTI URL: <http://yourmediathreaddomain/lti/>
+* Save
 
+The Mediathread component should now be configured. When you click Launch, EdX will launch Mediathread in a new tab, log the user in and navigate them to their course.
 
+  
 ### Moodle
-##### Launch Configuration
+_coming soon_
 
 ### Architecture & Implementation
 The [Mediathread LTI provider implementation](https://github.com/ccnmtl/mediathread/tree/master/lti_auth) relies on the [PyLTI library](https://github.com/mitodl/pylti), a python implementation of the LTI library. The [lti interaction](https://github.com/ccnmtl/mediathread/blob/master/lti_auth/lti.py) is a Django port of the [MIT LTI Flask Sample](https://github.com/mitodl/mit_lti_flask_sample).
