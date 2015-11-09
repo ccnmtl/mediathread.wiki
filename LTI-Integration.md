@@ -28,8 +28,13 @@ PYLTI_CONFIG = {
 ```
 
 ### The Course
-* Create your Mediathread course via the /admin/ console. [See README](https://github.com/ccnmtl/mediathread/blob/master/README.markdown)
-* Note the course group name.
+1. Create your Mediathread course via the /admin/ console. [See README](https://github.com/ccnmtl/mediathread/blob/master/README.markdown)
+2. Note the course group name and the course faculty group name.
+3. Get the course LTI context_id for your LMS.
+4. In the Mediathread admin/ area. Create a new LTI Course Context.
+* Choose the course group name and the course faculty group.
+* Specify the LMS course context_id.
+* Click Save.
 
 ## Configuring Your LMS
 ### Blackboard
@@ -45,15 +50,8 @@ _coming soon_
 * Name: Mediathread
 * Add your generated consumer key and secret
 * Config Url: `your mediathread domain`/lti/config.xml
-* Submit
-6. Edit the Mediathread App
-* Find your course's group name via the Mediathread /admin/ console. 
-In the Custom fields area, enter the following. One custom field per line.
-`course_group=the course group name`  
-`custom_landing_page=True`
-* Click submit
 
-Mediathread will now be available on the left-hand sidebar. And, a Mediathread icon will display in the Canvas composition editor for discussions, assignments and assignment responses. Items and selections can be embedded in any written material
+Mediathread will now be available on the left-hand sidebar. And, a Mediathread icon will display in the Canvas composition editor for discussions, assignments and assignment responses. Items and selections can be embedded in any written material.
 
 ### EdX
 1. Login to EdX and access your course.
@@ -64,7 +62,6 @@ Mediathread will now be available on the left-hand sidebar. And, a Mediathread i
 6. In a existing or new unit, choose to add a new component > advanced > LTI.
 7. Click Edit and configure the Mediathread interaction.
 * Button Name: Launch
-* Add Custom Parameter: course_group=the_course_group_name
 * Display Name: Mediathread
 * LTI ID: lti_mediathread
 * Open In New Page: True
@@ -72,7 +69,6 @@ Mediathread will now be available on the left-hand sidebar. And, a Mediathread i
 * Save
 
 The Mediathread component should now be configured. When you click Launch, EdX will launch Mediathread in a new tab, log the user in and navigate them to their course.
-
   
 ### Moodle
 
@@ -80,12 +76,19 @@ The Mediathread component should now be configured. When you click Launch, EdX w
 The [Mediathread LTI provider implementation](https://github.com/ccnmtl/mediathread/tree/master/lti_auth) relies on the [PyLTI library](https://github.com/mitodl/pylti), a python implementation of the LTI standard. The [lti interaction](https://github.com/ccnmtl/mediathread/blob/master/lti_auth/lti.py) is a Django port of the [MIT LTI Flask Sample](https://github.com/mitodl/mit_lti_flask_sample).
 
 #### Authentication
+On any interaction, the LMS will send along an oAuth authentication request. The user is authenticated via a [custom Django authentication layer](https://docs.djangoproject.com/en/1.8/topics/auth/customizing/), implemented in [auth.py](https://github.com/ccnmtl/mediathread/blob/master/lti_auth/auth.py). The following steps occur:
 
+1. The oAuth request is [verified based on session type](https://github.com/ccnmtl/mediathread/blob/master/lti_auth/lti.py#L79).
+
+2. A course's group and faculty group is identified via the [LTICourseContext]() and the [LTI context_id](https://www.imsglobal.org/specs/ltiv1p0/implementation-guide) passed by the LMS consumer.
+
+3. A user is created or retrieved. The code first attempts to match the user up by e-mail address. If that fails, an LTI-only username is [concocted based on the oauth_consumer_key and the user_id](https://github.com/ccnmtl/mediathread/blob/master/lti_auth/lti.py#L21) passed by the LMS consumer. This username is matched with an existing User (i.e. a return visit) or newly created.
+
+4. The user is added to the groups identified by the LTICourseContext.
 
 #### Launch
 
+Once a user is authenticated, the view is routed appropriately. Edx and Moodle both can launch Mediathread in a new page. Canvas is routed to a special "landing page" to [force a launch in a new page](https://github.com/ccnmtl/mediathread/blob/master/lti_auth/views.py#L36).
 
 ### Issues, Notes, ToDo
 * Verify interaction via HTTPS 
-* Remove courseaffils dependencies (By 12/2015)
-* Auto-course creation
