@@ -92,3 +92,4 @@ Once a user is authenticated, the view is routed appropriately. Edx and Moodle b
 
 ### Issues, Notes, ToDo
 * Verify interaction via HTTPS 
+* Video annotations are not queued up correctly. ("seek" is missing)
