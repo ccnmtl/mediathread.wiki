@@ -71,6 +71,7 @@ Mediathread will now be available on the left-hand sidebar. And, a Mediathread i
 The Mediathread component should now be configured. When you click Launch, EdX will launch Mediathread in a new tab, log the user in and navigate them to their course.
   
 ### Moodle
+_coming soon_
 
 ### Architecture & Implementation
 The [Mediathread LTI provider implementation](https://github.com/ccnmtl/mediathread/tree/master/lti_auth) relies on the [PyLTI library](https://github.com/mitodl/pylti), a python implementation of the LTI standard. The [lti interaction](https://github.com/ccnmtl/mediathread/blob/master/lti_auth/lti.py) is a Django port of the [MIT LTI Flask Sample](https://github.com/mitodl/mit_lti_flask_sample).
