@@ -14,7 +14,7 @@ We've addressed various issues in Mediathread's bookmarklet and extensions.
 
 ###Infrastructure
 #####Vimeo
-Mediathread's Vimeo player has been upgraded, and no longer requires Flash.
+We've updated Mediathread's Vimeo player, and now it doesn't require Flash.
 
 #####Django
 Django library upgraded to 1.8.8.
