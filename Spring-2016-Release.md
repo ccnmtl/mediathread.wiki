@@ -2,7 +2,7 @@ _tag: 2016.spring.1_
 
 ###Features
 #####TinyMCE
-TinyMCE has been upgraded from version 3 to 4. The new TinyMCE provides a nicer editing experience.
+We've upgraded TinyMCE from version 3 to 4. The new TinyMCE provides a nicer editing experience.
 
 #####Safari and Firefox extensions
 We've ported our Chrome extension to Safari and Firefox:
