@@ -9,6 +9,9 @@ We've ported our Chrome extension to Safari and Firefox:
 * [mediathread-safari](https://github.com/ccnmtl/mediathread-safari/releases/tag/0.0.3)
 * [mediathread-firefox](https://github.com/ccnmtl/mediathread-firefox/releases/tag/0.1.5)
 
+###Fixes
+We've addressed various issues in Mediathread's bookmarklet and extensions.
+
 ###Infrastructure
 #####Django
 Django library upgraded to 1.8.8.
