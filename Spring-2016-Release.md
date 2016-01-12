@@ -13,6 +13,9 @@ We've ported Mediathread's Chrome extension to Safari and Firefox:
 We've addressed various issues in Mediathread's bookmarklet and extensions.
 
 ###Infrastructure
+#####Vimeo
+Mediathread's Vimeo player has been upgraded, and no longer requires Flash.
+
 #####Django
 Django library upgraded to 1.8.8.
 
