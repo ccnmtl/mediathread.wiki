@@ -5,7 +5,7 @@ _tag: 2016.spring.1_
 We've upgraded TinyMCE from version 3 to 4. The new TinyMCE provides a nicer editing experience.
 
 #####Safari and Firefox extensions
-We've ported our Chrome extension to Safari and Firefox:
+We've ported Mediathread's Chrome extension to Safari and Firefox:
 * [mediathread-safari](https://github.com/ccnmtl/mediathread-safari/releases/tag/0.0.3)
 * [mediathread-firefox](https://github.com/ccnmtl/mediathread-firefox/releases/tag/0.1.5)
 
