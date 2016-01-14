@@ -13,6 +13,7 @@ on certain sites.
 We've ported Mediathread's Chrome extension to Safari and Firefox:
 * [mediathread-safari](https://github.com/ccnmtl/mediathread-safari/releases/tag/0.0.3)
 * [mediathread-firefox](https://github.com/ccnmtl/mediathread-firefox/releases/tag/0.1.6)
+
 These extensions should work, but they haven't been widely tested and are still new.
 
 ###Fixes
