@@ -25,6 +25,7 @@ the sites we've fixed problems for in the bookmarklet and extensions:
 * http://www.blakearchive.org/ - Fixed image collection
 * http://digitalcollections.nypl.org/ - Fixed image collection
 * https://babel.hathitrust.org/ - Fixed image collection
+* https://archive.org/details/911 - Fixed image / video collection
 
 ###Infrastructure
 #####Vimeo
