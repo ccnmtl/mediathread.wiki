@@ -17,7 +17,11 @@ We've ported Mediathread's Chrome extension to Safari and Firefox:
 These extensions should work, but they haven't been widely tested and are still new.
 
 ###Fixes
-We've addressed various issues in Mediathread's bookmarklet and extensions.
+We've addressed various issues in Mediathread's bookmarklet and extensions. Here are
+the sites we've fixed problems for in the bookmarklet and extensions:
+* http://www.asia.si.edu/ - Fixed high resolution image collection
+* https://mcid.mcah.columbia.edu/ - Fixed image collection
+* http://www.thlib.org/ - Fixed image collection
 
 ###Infrastructure
 #####Vimeo
