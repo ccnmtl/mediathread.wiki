@@ -19,12 +19,12 @@ These extensions should work, but they haven't been widely tested and are still 
 ###Fixes
 We've addressed various issues in Mediathread's bookmarklet and extensions. Here are
 the sites we've fixed problems for in the bookmarklet and extensions:
-* http://www.asia.si.edu/ - Fixed high resolution image collection
+* https://www.asia.si.edu/ - Fixed high resolution image collection
 * https://mcid.mcah.columbia.edu/ - Fixed image collection
 * http://www.thlib.org/ - Fixed image collection
 * http://www.blakearchive.org/ - Fixed image collection
 * http://digitalcollections.nypl.org/ - Fixed image collection
-* http://babel.hathitrust.org/ - Fixed image collection
+* https://babel.hathitrust.org/ - Fixed image collection
 
 ###Infrastructure
 #####Vimeo
