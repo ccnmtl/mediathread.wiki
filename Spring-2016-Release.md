@@ -4,10 +4,16 @@ _tag: 2016.spring.1_
 #####TinyMCE
 We've upgraded TinyMCE from version 3 to 4. The new TinyMCE provides a nicer editing experience.
 
+#####Bookmarklet upgrade
+In this release, all bookmarklet users will be prompted to upgrade their bookmarklet.
+The new bookmarklet version adds error checking, which detects image collection errors
+on certain sites.
+
 #####Safari and Firefox extensions
 We've ported Mediathread's Chrome extension to Safari and Firefox:
 * [mediathread-safari](https://github.com/ccnmtl/mediathread-safari/releases/tag/0.0.3)
-* [mediathread-firefox](https://github.com/ccnmtl/mediathread-firefox/releases/tag/0.1.5)
+* [mediathread-firefox](https://github.com/ccnmtl/mediathread-firefox/releases/tag/0.1.6)
+These extensions should work, but they haven't been widely tested and are still new.
 
 ###Fixes
 We've addressed various issues in Mediathread's bookmarklet and extensions.
