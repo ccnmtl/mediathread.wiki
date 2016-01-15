@@ -38,5 +38,6 @@ Django library upgraded to 1.8.8.
 The Select2 JavaScript selection library has been upgraded to 3.5.4.
 
 #####LTI
+LTI interaction is ready for its closeup. We are prepping to pilot a course here at Columbia this spring.
 * SSL interactions with Canvas and EdX are now working as expected.
 * LTI Course configuration was reworked to improve the flow. The Mediathread course setting page now allows faculty to enable a course and receive a unique token. The token is then used in the LMS consumer LTI configuration. Improved error handling also prompts users to fix or add configuration options if they are missing.
