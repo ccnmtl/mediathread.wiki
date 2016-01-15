@@ -77,7 +77,7 @@ Mediathread will now be available on the left-hand sidebar. And, a Mediathread i
 * LTI ID: lti_mediathread
 * Custom Parameter: custom_course_context=`Unique Course Id`
 * Open In New Page: True
-* LTI URL: <http://yourmediathreaddomain/lti/>
+* LTI URL: <https://yourmediathreaddomain/lti/>
 * Save
 
 The Mediathread component should now be configured. When you click Launch, EdX will launch Mediathread in a new tab, log the user in and navigate them to their course.
@@ -102,7 +102,3 @@ On any interaction, the LMS will send along an oAuth authentication request. The
 #### Launch
 
 Once a user is authenticated, the view is routed appropriately. Edx and Moodle both can launch Mediathread in a new page. Canvas is routed to a special "landing page" to [force a launch in a new page](https://github.com/ccnmtl/mediathread/blob/master/lti_auth/views.py#L36).
-
-### Issues, Notes, ToDo
-* Verify interaction via HTTPS 
-* Video annotations are not queued up correctly. ("seek" is missing)
