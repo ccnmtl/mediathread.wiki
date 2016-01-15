@@ -75,6 +75,7 @@ Mediathread will now be available on the left-hand sidebar. And, a Mediathread i
 * Button Name: Launch
 * Display Name: Mediathread
 * LTI ID: lti_mediathread
+* Custom Parameter: custom_course_context=`Unique Course Id`
 * Open In New Page: True
 * LTI URL: <http://yourmediathreaddomain/lti/>
 * Save
