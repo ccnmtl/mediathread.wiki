@@ -34,3 +34,5 @@ We've updated Mediathread's Vimeo player, and now it doesn't require Flash.
 #####Django
 Django library upgraded to 1.8.8.
 
+#####Select2
+The Select2 JavaScript selection library has been upgraded to 3.5.4.
