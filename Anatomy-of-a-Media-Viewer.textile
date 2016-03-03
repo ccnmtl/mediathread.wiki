@@ -26,7 +26,7 @@ h3. AssetView
 
 The assetview is the code to create the DOM object that shows the asset, and provides the hooks necessary to focus and get the focus of an asset.  
 
-For video, a good example is: "sherdjs/src/video/views/realplayer.js":http://github.com/ccnmtl/SherdJS/blob/master/src/video/views/youtube.js
+For video, a good example is: "sherdjs/src/video/views/youtube.js":http://github.com/ccnmtl/SherdJS/blob/master/src/video/views/youtube.js
 
 For other assets, take a look at "sherdjs/src/image/views/fsiviewer.js":http://github.com/ccnmtl/SherdJS/blob/master/src/image/views/fsiviewer.js
 
