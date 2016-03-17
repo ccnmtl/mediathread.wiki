@@ -1,5 +1,7 @@
-Record selenium exceptions as they happen, noting the test & the failure line.
+Record selenium exceptions as they happen, noting the test & the failure line. Failures organized by feature.
 
+### assignment
+**Failures**  
 * assignment.feature 2. Student creates assignment response   
 
 * assignment.feature 2. Student creates assignment response  
@@ -22,13 +24,10 @@ Record selenium exceptions as they happen, noting the test & the failure line.
 * assignment.feature 4. Assignment Response - visibility rules          
  * AssertionError: Cannot find link Published to Class
 
-* composition.feature 3. Composition Visibility - Student Viewing Instructor Created Information 
+### composition
+**Failures**  
 
-* homepage.delete.feature 4. Student can delete his own response 
- * Then there is not a "Sample Assignment Response" link  
-  
-* quickedit.feature 2. Instructor creates a selection
- * Then the "Create Selection" form disappears       
+* composition.feature 3. Composition Visibility - Student Viewing Instructor Created Information 
 
 * composition.feature 4. Homepage Composition Visibility - Student/Instructor Viewing Another Student's Compositions
  * public | Whole Class - all class members can view | Published to Class | 1     |   
@@ -36,11 +35,26 @@ Record selenium exceptions as they happen, noting the test & the failure line.
         `if owner.text != name:`
     `StaleElementReferenceException: Message: {"errorMessage":"Element is no longer attached to the DOM","request":
 
+
+### homepage.delete
+**Failures**  
+
+* homepage.delete.feature 4. Student can delete his own response 
+ * Then there is not a "Sample Assignment Response" link  
+
+### quickedit
+**Failures**  
+* quickedit.feature 2. Instructor creates a selection
+ * Then the "Create Selection" form disappears       
+
+### single_asset_view
+**Failures**  
+
 * single_asset_view.feature 3. Edit global annotation as student                          
 * single_asset_view.feature 3. Edit global annotation as student  
  * And I see "Here are my notes"   
 
-### Taxonomy
+### taxonomy
 **Notes**  
 * [Tuning](https://github.com/ccnmtl/mediathread/pull/550) to address failures 3/17/2016
 
