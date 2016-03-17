@@ -48,8 +48,7 @@ Record selenium exceptions as they happen, noting the test & the failure line. F
 ### single_asset_view
 **Failures**  
 
-* single_asset_view.feature 3. Edit global annotation as student                          
-* single_asset_view.feature 3. Edit global annotation as student  
+* single_asset_view.feature 3. Edit global annotation as student +3  
  * And I see "Here are my notes"   
 
 ### taxonomy
