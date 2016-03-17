@@ -27,7 +27,7 @@ Record selenium exceptions as they happen, noting the test & the failure line. F
 
 * composition.feature 3. Composition Visibility - Student Viewing Instructor Created Information 
 
-* composition.feature 4. Homepage Composition Visibility - Student/Instructor Viewing Another Student's Compositions
+* composition.feature 4. Homepage Composition Visibility - Student/Instructor Viewing Another Student's Compositions + 2  
  * public | Whole Class - all class members can view | Published to Class | 1     |   
       `File "/home/travis/build/ccnmtl/mediathread/terrain.py", line 503, in the_owner_is_name_in_the_title_column`
         `if owner.text != name:`
