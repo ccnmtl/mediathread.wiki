@@ -5,7 +5,7 @@ Record selenium exceptions as they happen, noting the test & the failure line. F
 * assignment.feature 2. Student creates assignment response +2  
  * And there is an open Composition panel           
 
-* assignment.feature 3. Instructor provides response feedback +3
+* assignment.feature 3. Instructor provides response feedback +4
  * Then the owner is "Me" in the Composition column    
 `File "/home/travis/build/ccnmtl/mediathread/terrain.py", line 502, in the_owner_is_name_in_the_title_column`
         `if owner.text != name:`
