@@ -40,6 +40,11 @@ Record selenium exceptions as they happen, noting the test & the failure line.
 * single_asset_view.feature 3. Edit global annotation as student  
  * And I see "Here are my notes"   
 
+### Taxonomy
+**Notes**  
+* [Tuning](https://github.com/ccnmtl/mediathread/pull/550) to address failures 3/17/2016
+
+**Failures**  
 * taxonomy.feature 7. Delete Term
  * Then there is a "Colors" link
 
