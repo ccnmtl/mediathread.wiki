@@ -46,10 +46,12 @@ Record selenium exceptions as they happen, noting the test & the failure line. F
  * Then the "Create Selection" form disappears       
 
 ### single_asset_view
-**Failures**  
+**Note**
+* [Tuning](https://github.com/ccnmtl/mediathread/pull/551) to address failures 3/17/2016
 
+**Failures**  
 * single_asset_view.feature 3. Edit global annotation as student +3  
- * And I see "Here are my notes"   
+ * And I see "Here are my notes"
 
 ### taxonomy
 **Notes**  
