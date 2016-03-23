@@ -52,6 +52,16 @@ Record selenium exceptions as they happen, noting the test, the failure line & t
 **Failures**  
 * single_asset_view.feature 3. Edit global annotation as student +3  
  * And I see "Here are my notes"
+* single_asset_view.feature 2. Edit global annotation
+Then the item header is "Updated MAAP Award Reception"                          
+`# mediathread/assetmgr/features/assetmgr-steps.py:11`
+    `Traceback (most recent call last):`
+      `File "/home/travis/build/ccnmtl/mediathread/ve/lib/python2.7/site-packages/lettuce/core.py", line 144, in __call__`
+        `ret = self.function(self.step, *args, **kw)`
+      `File "/home/travis/build/ccnmtl/mediathread/mediathread/assetmgr/features/assetmgr-steps.py", line 16, in the_item_header_is_name`
+        `elt = wait.until(visibility_of_element_located((By.XPATH, selector)))`
+      `File "/home/travis/build/ccnmtl/mediathread/ve/lib/python2.7/site-packages/selenium/webdriver/support/wait.py", line 80, in until`
+        `raise TimeoutException(message, screen, stacktrace)`
 
 ### taxonomy
 **Failures**  
