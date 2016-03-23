@@ -43,8 +43,10 @@ Record selenium exceptions as they happen, noting the test, the failure line & t
 ### quickedit
 **Failures**  
 * quickedit.feature 2. Instructor creates a selection
- * Then the "Create Selection" form disappears       
-
+ * Then the "Create Selection" form disappears
+* quickedit.feature 3. Instructor edits a selection         
+  mediathread/projects/features/project-steps.py:262
+    Then the "Edit Selection" form disappears          
 ### single_asset_view
 **Failures**  
 * single_asset_view.feature 3. Edit global annotation as student +3  
