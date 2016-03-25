@@ -33,6 +33,9 @@ Record selenium exceptions as they happen, noting the test, the failure line & t
         `if owner.text != name:`
     `StaleElementReferenceException: Message: {"errorMessage":"Element is no longer attached to the DOM","request":
 
+### sliding panels
+sliding_panels.feature 1. Composition At Various Resolutions      
+`django.db.utils.IntegrityError: Problem installing fixture '/home/travis/build/ccnmtl/mediathread/mediathread/main/fixtures/sample_assignment.json': Could not load structuredcollaboration.Collaboration(pk=2): columns content_type_id, object_pk are not unique`
 
 ### homepage.delete
 **Failures**  
