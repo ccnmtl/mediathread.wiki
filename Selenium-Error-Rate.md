@@ -65,6 +65,18 @@ Then the item header is "Updated MAAP Award Reception"
         `elt = wait.until(visibility_of_element_located((By.XPATH, selector)))`
       `File "/home/travis/build/ccnmtl/mediathread/ve/lib/python2.7/site-packages/selenium/webdriver/support/wait.py", line 80, in until`
         `raise TimeoutException(message, screen, stacktrace)`
+* single_asset_view.feature 4. References tab 3/28/2016  
+`    Then I save the changes                                                         # terrain.py:810`  
+    `And there is a "Published to Class" link                                        # terrain.py:235`  
+    `Traceback (most recent call last):`
+      `File "/home/travis/build/ccnmtl/mediathread/ve/lib/python2.7/site-packages/lettuce/core.py", line 144, in __call__`
+        `ret = self.function(self.step, *args, **kw)`
+      `File "/home/travis/build/ccnmtl/mediathread/terrain.py", line 247, in there_is_a_text_link`
+        `wait.until(visibility_of_element_located((By.PARTIAL_LINK_TEXT, text)))`
+      `File "/home/travis/build/ccnmtl/mediathread/ve/lib/python2.7/site-packages/selenium/webdriver/support/wait.py", line 80, in until`
+        `raise TimeoutException(message, screen, stacktrace)`
+    `TimeoutException: Message: `
+    `Screenshot: available via screen`
 
 ### taxonomy
 **Failures**  
