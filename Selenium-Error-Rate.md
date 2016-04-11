@@ -85,3 +85,6 @@ Then the item header is "Updated MAAP Award Reception"
 
 * taxonomy.feature 2. Duplicate Taxonomy  
  * Then there is a "Colors" link    
+
+* taxonomy.feature 1. Create, Duplicate, Delete Taxonomy 
+  *  Then there is a "Colors" concept   
