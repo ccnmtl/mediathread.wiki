@@ -80,11 +80,6 @@ Then the item header is "Updated MAAP Award Reception"
 
 ### taxonomy
 **Failures**  
-* taxonomy.feature 7. Delete Term
- * Then there is a "Colors" link
-
-* taxonomy.feature 2. Duplicate Taxonomy  
- * Then there is a "Colors" link    
-
 * taxonomy.feature 1. Create, Duplicate, Delete Taxonomy 
   *  Then there is a "Colors" concept   
+File "/home/travis/build/ccnmtl/mediathread/mediathread/taxonomy/features/taxonomy-steps.py", line 215, in there_is_a_text_concept
