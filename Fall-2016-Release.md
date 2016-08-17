@@ -2,16 +2,16 @@ _tag: 2016.fall.1_
 
 ###Features
 
-#####Course Activation (Columbia University only)
+####Course Activation (Columbia University only)
 Columbia University instructors can now activate a Mediathread courses
 
-#####Course Roster Management
+####Course Roster Management
 Instructors can now manage their course rosters independently. Course participants can be invited to the class via e-mail, removed from the class, promoted to a faculty role or demoted to a student role.
 
-#####Course List Flow
+####Course List Flow
 * On login, instructors are now navigated to the course list page. Columbia University instructors can activate courses from this page. And soon, all instructors will be able to create a course from here without needing administrative support.
 
-#####Mediathread Navigation Bar
+####Mediathread Navigation Bar
 The navigation bar has been updated to provide a cleaner flow.
 * User actions have been moved to the far right.
    * "Switch Courses" has been renamed to "My Courses"
