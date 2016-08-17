@@ -24,6 +24,8 @@ Plus, a few system notes
 
 RELEASES
 
+[[Fall 2016 Release]] - Expected August 26, 2016
+
 [[Spring 2016 Release]] - Completed January 21, 2016
 
 [[Fall 2015 Midterm Release]] - Completed November 2, 2015
