@@ -1,7 +1,7 @@
 _tag: 2016.fall.1_
 
-###Infrastructure Note
-Here at Columbia, Mediathread now runs purely under https://. We've made the switch as we've recently encountered many issues when trying to run in an insecure context, i.e. YouTube was no longer playing videos in Safari and the extension was having trouble collecting materials. If you're running an instance locally, we strongly suggest making the switch. When you do, review any custom settings to ensure resources like Flowplayer are also served securely.
+###SSL Infrastructure Note
+Here at Columbia, Mediathread now runs purely under https://. We've made the switch as we've recently encountered many issues when trying to run in an insecure context, i.e. YouTube was no longer playing videos in Safari and the extension was having trouble collecting materials. If you're running an instance locally, we strongly suggest making the switch now. When you do, review any custom settings to ensure resources like Flowplayer are also served securely.
 
 ###Features
 
