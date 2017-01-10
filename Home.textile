@@ -2,7 +2,7 @@ Welcome to the Mediathread wiki!
 
 Learn more about the Mediathread project: "http://mediathread.info":http://mediathread.info
 
-Follow us on twitter to track new releases: "http://twitter.com/CUmediathread":http://twitter.com/CUmediathread
+Follow us on twitter to track new releases: "https://twitter.com/mediathreadinfo":https://twitter.com/mediathreadinfo
 Please join us in our discussion group: "http://groups.google.com/group/mediathread":http://groups.google.com/group/mediathread
 
 ***
