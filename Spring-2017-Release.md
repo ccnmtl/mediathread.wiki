@@ -10,7 +10,7 @@ alongside their primary media into what we are calling a "Sequence". A
 sequence assignment can have many pedogogical uses that we're
 interested in exploring and supporting.
 
-The students' sequence assignment response contains a reflection space
+The sequence assignment response contains a reflection space
 for the students to fill out, and allows for comments from the
 instructor.
 
