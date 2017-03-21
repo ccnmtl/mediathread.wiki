@@ -10,9 +10,7 @@ A user logged into a configured LTI consumer can now seamlessly launch and login
 ### Extended integration
 In the Canvas platform, Mediathread also supports editor button integration to allow item and selection embedding in assignments and discussions.
 
-### Configuration
-
-#### For Application Maintainers
+### Installation
 
 The LMS Consumer authenticates to Mediathread via a shared consumer key and secret. To configure a specific key and secret for your installation:
 
@@ -30,11 +28,8 @@ PYLTI_CONFIG = {
 }
 ```
 
-#### For Instructors
-
-1. First, create your Mediathread course. [See README](https://github.com/ccnmtl/mediathread/blob/master/README.markdown).
-
 ## Configuring Your LMS
+
 ### Blackboard
 _coming soon_
 
@@ -56,7 +51,10 @@ _coming soon_
 
 Mediathread configuration is now complete. Students will see the Mediathread link in the left sidebar. And, a Mediathread icon will display in the Canvas composition editor for discussions, assignments and assignment responses. Items and selections can be embedded in any written material.
 
-#### Authentication
+### EdX
+_coming soon_
+
+## Architecture
 On any interaction, the LMS will send along an oAuth authentication request. The user is authenticated via a [custom Django authentication layer](https://docs.djangoproject.com/en/1.8/topics/auth/customizing/), implemented in [auth.py](https://github.com/ccnmtl/mediathread/blob/master/lti_auth/auth.py). The following steps occur:
 
 1. The oAuth request is [verified based on session type](https://github.com/ccnmtl/mediathread/blob/master/lti_auth/lti.py#L79).
