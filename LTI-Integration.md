@@ -12,7 +12,7 @@ In the Canvas platform, Mediathread also supports editor button integration to a
 
 ### Installation
 
-The LMS Consumer authenticates to Mediathread via a shared consumer key and secret. To configure a specific key and secret for your installation:
+For application maintainers: The LMS Consumer authenticates to Mediathread via a shared consumer key and secret. To configure a specific key and secret for your Mediathread instance.
 
 1. Generate a Consumer Key and Secret. You can enter any combination of letters, numbers or symbols for either of these fields. Note: It's a good idea to choose a distinguishing name for the Consumer Key if you plan on having multiple Consumer Keys. 
 
