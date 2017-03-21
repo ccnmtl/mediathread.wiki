@@ -55,16 +55,22 @@ Mediathread configuration is now complete. Students will see the Mediathread lin
 _coming soon_
 
 ## Architecture
+
+### Auth
 On any interaction, the LMS will send along an oAuth authentication request. The user is authenticated via a [custom Django authentication layer](https://docs.djangoproject.com/en/1.8/topics/auth/customizing/), implemented in [auth.py](https://github.com/ccnmtl/mediathread/blob/master/lti_auth/auth.py). The following steps occur:
 
 1. The oAuth request is [verified based on session type](https://github.com/ccnmtl/mediathread/blob/master/lti_auth/lti.py#L79).
 
-2. A course is identified by the LTI context_id passed along by the LMS Consumer. The LTICourseContext holds the context and the pointers to two groups: one for all class members and one for faculty.
+2. A course is identified by the LTI context_id passed along by the LMS Consumer. The LTICourseContext holds the context and the pointers to two groups: one for all class members and one for faculty. (The LTICourseContext is created during the initial connect step.)
 
-3. A user is created or retrieved. The code first attempts to match the user up by the LMS identifier, then the e-mail address. If those fail, an LTI-only username [concocted based on the oauth_consumer_key and the user_id](https://github.com/ccnmtl/mediathread/blob/master/lti_auth/lti.py#L21) is passed by the LMS consumer. This username is matched with an existing User (i.e. a return visit) or newly created.
+3. A user is created or retrieved. The code first attempts to find a user by these identifiers:
+* `lis_person_sourcedid`
+* `lis_person_contact_email_primary`
+* A hashed username based on `oauth_consumer_key` and the `user_id`
+If the user is not found, a user is created based on the above parameters plus the `lis_person_name_full`.
 
-4. The user is added to the groups identified by the LTICourseContext.
+4. The user is added to the Mediathread groups identified by the LTICourseContext.
 
-#### Launch
+### Launch
 
-Once a user is authenticated, the view is routed appropriately. Edx and Moodle both can launch Mediathread in a new page. Canvas is routed to a special "landing page" to [force a launch in a new page](https://github.com/ccnmtl/mediathread/blob/master/lti_auth/views.py#L36).
+Once a user is authenticated, the view is routed appropriately to the requested course. Edx and Moodle both can launch Mediathread in a new page. Canvas is routed to a special "landing page" to [force a launch in a new page](https://github.com/ccnmtl/mediathread/blob/master/lti_auth/views.py#L36).
