@@ -9,7 +9,7 @@ Please join us in our discussion group: "http://groups.google.com/group/mediathr
 
 Our [[Roadmap]]
 
-Currently [[Supported Media in the MediaThread Bookmarklet]]
+Currently "Supported Media in the MediaThread extension":https://mediathread.readthedocs.io/en/latest/supported_media.html
 Site owners with unsupported content should check out [[Getting Your Content Supported in MediaThread]]
 
 Plus, a few system notes
