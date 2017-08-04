@@ -1,6 +1,11 @@
-The Columbia Center for New Media Teaching and Learning (CCNMTL) works on features targeting near-term project requirements. We use Mediathread in Columbia classes, and targets are mostly for the beginning of a semester: Summer (late June), Fall (September), or Spring (January).
+The Columbia Center for New Media Teaching and Learning (CCNMTL) works on features targeting near-term project requirements. We use Mediathread in Columbia classes, and targets are generally for the beginning of a semester: Summer (late June), Fall (September), or Spring (January).
 
-Obviously, we'd be excited for others to work on the developing platform for fostering deep analysis of image, audio, and video assets.
+==Spring 2017==
+* 
+
+==Fall 2017==
+* Continued LTI integration and testing
+* Development process underway for personal sandbox feature
 
 ==Spring 2014==
 * Composition export / OAC compliance
