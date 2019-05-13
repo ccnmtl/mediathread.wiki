@@ -1,8 +1,8 @@
 _tag: 2017.spring.0_
 
-###Features
+## Features
 
-####Sequence Assignment
+### Sequence Assignment
 This release introduces a new assignment type in Mediathread: the sequence assignment. Mediathread now has three distinct assignment types that instructors can use to build and track student assignments: composition assignment, selection assignment, and sequence assignment.
 
 A sequence assignment allows students to line up a **primary video or audio** against multiple **secondary selections and/or text annotations**. The secondary selections will appear at designated points when the primary selection plays.
@@ -16,8 +16,8 @@ other students who have submitted or to the entire class, and also
 have the option of being shared publicly with the world via a
 permanent URL.
 
-###Fixes & Small Changes
+## Fixes & Small Changes
 * Various back-end errors have been addressed.
 
-###Infrastructure
+## Infrastructure
 * Flowplayer updated to version 6
