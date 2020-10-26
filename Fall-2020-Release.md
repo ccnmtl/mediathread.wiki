@@ -3,7 +3,7 @@ modernize and streamline the user-interface to provide a more accessible and int
 
 The clean redesign and many feature improvements were unveiled to Mediathread power users at the end of August to positive feedback. 
 
-Features
+## Features
 
 ### User-interface overhaul
 The Mediathread user-interface represented a patchwork of styles and approaches. The team has taken the opportunity to fully refresh the interface using a minimal, modern approach, leaning heavily on Bootstrap components like cards, accordions and badges. Every page in the site was updated to reflect the new design.
