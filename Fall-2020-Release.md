@@ -11,24 +11,20 @@ The Mediathread user-interface represented a patchwork of styles and approaches.
 ### Collection as homepage
 A new course homepage focuses on the collected course media, allowing a user to quickly see their media items or find instructions on collecting and uploading material.
 
-### More prominent media
+### Prominent media windows
 The item detail space was redesigned to put the focus on the media, creating a significantly larger viewing area. The annotation process has been simplified to remove "item-level" notes and tags, a significant source of confusion to users over the years.
 
-### Primary Sections
+### Improved Navigation
 A three-tab triptych offers omnipresent navigational access to the primary application sections -- Collection, Assignments and Projects. Assignments were separated from standalone projects to simplify workflow for faculty and students.
 
-### Composition reorientation
-The composition assignment was reconceived in a vertical space, ending the aging "sliding panels" interface that seemed so chic in 2011.  making the media selections significantly more prominent.
+### Tilting the Composition
+The composition assignment was reconceived in a vertical space, ending the aging horizontal "sliding panels" interface that seemed so chic in 2011. The media window is significantly more prominent, creating a sleeker published view.
 
-### Discussion Assignment
+### The New Discussion Assignment
 The discussion feature was transformed into an assignment and given a thorough review to fix bugs and user-interface awkwardness.
-
-### Separating Assignments and Porj
 
 ### Assignment Lists
 Assignments and projects are listed in a utilitarian table format, allowing quicker ways of finding information through searching and sorting.
 
-Additional core infrastructure improvements were completed to ensure the application is
-sustainable for many years. These included a Python3 upgrade, a Django 2.2 upgrade, a
-refactoring of the URL structure to address courses, and a migration to a new integration test
-suite.
+### Infrastructure Updates
+Additional core infrastructure improvements were completed to ensure the application is sustainable for many years. These included a Python3 upgrade, a Django 2.2 upgrade, a refactoring of the URL structure to address courses. The deprecated Lettuce integration tests were migrated to Cypress.
