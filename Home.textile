@@ -23,6 +23,7 @@ Plus, a few system notes
 ***
 
 RELEASES
+A note about releases: We have switched to a continuous integration model rather than semesterly releases. Features are designed, implemented and released throughout the year. We will continue to do release notes for large efforts, but expect more regular "feature notes" for smaller improvements and enhancements.
 
 [[Fall 2020 Release]] - Completed August 2020
 
