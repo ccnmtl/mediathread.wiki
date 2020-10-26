@@ -24,6 +24,8 @@ Plus, a few system notes
 
 RELEASES
 
+[[Fall 2020 Release]] - Completed August 2020
+
 [[Spring 2017 Release]] - Completed January 10, 2017
 
 [[Fall 2016 Release]] - Completed August 26, 2016
