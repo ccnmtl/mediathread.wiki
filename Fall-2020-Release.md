@@ -15,7 +15,7 @@ A new course homepage focuses on the collected course media, allowing a user to 
 The item detail space was redesigned to put the focus on the media, creating a significantly larger viewing area. The annotation process has been simplified to remove "item-level" notes and tags, a significant source of confusion to users over the years.
 
 ### Modern Media Players
-All video and audio files are now played through the `[react-player](https://www.npmjs.com/package/react-player)`, which supports a variety of format including YouTube and Vimeo. The [OpenLayers library](https://openlayers.org/) that underpins the image display and annotation was upgraded to version 6x from 2x.
+All video and audio files are now played throug [react-player](https://www.npmjs.com/package/react-player), which supports a variety of format including YouTube and Vimeo. The [OpenLayers library](https://openlayers.org/) that underpins the image display and annotation was upgraded to version 6x from 2x.
 
 ### Global Navigation
 A three-tab triptych offers omnipresent navigational access to the primary application sections -- Collection, Assignments and Projects. Assignments were separated from standalone projects to simplify workflow for faculty and students.
