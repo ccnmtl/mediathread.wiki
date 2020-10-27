@@ -32,5 +32,8 @@ The long-deprecated Lettuce integration tests were finally migrated to Cypress. 
 ### Addressable Courses
 The course infrastructure was refactored to remove cookie'd context. Course ids were added to all urls to allow users to navigate directly to their class space.
 
+### Merging mediathread.info and mediathread.ctl.columbia.edu
+Mediathread's publicly accessible pages now hold all the information about the application history, pedagogy and use cases. Our static site `mediathread.info` has been retired.
+
 ### Infrastructure Updates
 Additional core infrastructure improvements were completed to ensure the application is sustainable for many years. These included a Python3 upgrade and a Django 2.2 upgrade.
