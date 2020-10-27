@@ -6,18 +6,18 @@ The clean redesign and many feature improvements were unveiled to Mediathread po
 ## Features
 
 ### User-interface overhaul
-The Mediathread user-interface represented a patchwork of styles and approaches. The team has taken the opportunity to fully refresh the interface using a minimal, modern approach, leaning heavily on Bootstrap components like cards, accordions and badges. Every page in the site was updated to reflect the new design.
+The Mediathread user-interface represented a patchwork of styles and approaches. The team has taken the opportunity to fully refresh the interface using a minimal, modern approach, leaning heavily on Bootstrap components like cards, accordions and badges. Every page in the site was updated to reflect the new design, achieving a consistent visual experience.
 
 ### Collection as homepage
 A new course homepage focuses on the collected course media, allowing a user to quickly see their media items or find instructions on collecting and uploading material.
 
-### Prominent media windows
+### Prominent media displays
 The item detail space was redesigned to put the focus on the media, creating a significantly larger viewing area. The annotation process has been simplified to remove "item-level" notes and tags, a significant source of confusion to users over the years.
 
-### Improved Navigation
+### Global Navigation
 A three-tab triptych offers omnipresent navigational access to the primary application sections -- Collection, Assignments and Projects. Assignments were separated from standalone projects to simplify workflow for faculty and students.
 
-### Tilting the Composition
+### Composition Remodel
 The composition assignment was reconceived in a vertical space, ending the aging horizontal "sliding panels" interface that seemed so chic in 2011. The media window is significantly more prominent, creating a sleeker published view.
 
 ### The New Discussion Assignment
@@ -26,5 +26,11 @@ The discussion feature was transformed into an assignment and given a thorough r
 ### Assignment Lists
 Assignments and projects are listed in a utilitarian table format, allowing quicker ways of finding information through searching and sorting.
 
+###  New & Improved Integration Tests
+The long-deprecated Lettuce integration tests were finally migrated to Cypress. All existing tests were rewritten in the new framework and additional tests added.
+
+### Addressable Courses
+The course infrastructure was refactored to remove cookie'd context. Course ids were added to all urls to allow users to navigate directly to their class space.
+
 ### Infrastructure Updates
-Additional core infrastructure improvements were completed to ensure the application is sustainable for many years. These included a Python3 upgrade, a Django 2.2 upgrade, a refactoring of the URL structure to address courses. The deprecated Lettuce integration tests were migrated to Cypress.
+Additional core infrastructure improvements were completed to ensure the application is sustainable for many years. These included a Python3 upgrade and a Django 2.2 upgrade.
