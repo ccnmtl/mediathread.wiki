@@ -15,13 +15,13 @@ A new course homepage focuses on the collected course media, allowing a user to 
 The item detail space was redesigned to put the focus on the media, creating a significantly larger viewing area. The annotation process has been simplified to remove "item-level" notes and tags, a significant source of confusion to users over the years.
 
 ### Modern Media Players
-All video and audio files are now played through [react-player](https://www.npmjs.com/package/react-player), which supports a variety of format including YouTube and Vimeo. The [OpenLayers library](https://openlayers.org/) that underpins the image display and annotation was upgraded to version 6x from 2x.
+All video and audio files are now played through [react-player](https://www.npmjs.com/package/react-player), which supports a variety of format including YouTube and Vimeo. The [OpenLayers library](https://openlayers.org/) that underpins the image display and annotation was upgraded to version 6.x from 2.x.
 
 ### Global Navigation
 A three-tab triptych offers omnipresent navigational access to the primary application sections -- Collection, Assignments and Projects. Assignments were separated from standalone projects to simplify workflow for faculty and students.
 
 ### Composition Remodel
-The composition assignment was reconceived in a vertical space, ending the aging horizontal "sliding panels" interface that seemed so chic in 2011. The media window is significantly more prominent, creating a sleeker published view.
+The composition assignment was re-conceived in a vertical space, ending the aging horizontal "sliding panels" interface that seemed so chic in 2011. The media window is significantly more prominent, creating a sleeker published view.
 
 ### The New Discussion Assignment
 The discussion feature was transformed into an assignment and given a thorough review to fix bugs and user-interface awkwardness.
