@@ -1,6 +1,6 @@
 Welcome to the Mediathread wiki!
 
-Learn more about the Mediathread project: "http://mediathread.info":http://mediathread.info
+Learn more about the Mediathread project: "http://mediathread.ctl.columbia.edu":http://mediathread.ctl.columbia.edu
 
 Follow us on twitter to track new releases: "https://twitter.com/mediathreadinfo":https://twitter.com/mediathreadinfo
 Please join us in our discussion group: "http://groups.google.com/group/mediathread":http://groups.google.com/group/mediathread
