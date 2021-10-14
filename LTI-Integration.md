@@ -28,6 +28,29 @@ PYLTI_CONFIG = {
 }
 ```
 
+3. Configure the optional settings
+
+```
+LTI_TOOL_CONFIGURATION = {
+    'title': 'Mediathread',
+    'description': 'View and filter your Mediathread selections. '
+    'A new icon will show up in your course rich editor letting you '
+    'search and filter your Mediathread selections and click to '
+    'embed selections in your course material.',
+    'launch_url': 'lti/',
+    'embed_url': 'asset/embed/',
+    'embed_icon_url': 'img/icons/icon-16.png',
+    'embed_tool_id': 'mediathread',
+    'landing_url': '{}://{}/course/lti/{}/'
+}
+
+# Specify domains where teaching assistants should
+# assume a Mediathread faculty role
+LTI_ELEVATE_TEACHINGASSISTANTS = [
+    'www.canvas.domain',
+]
+```
+
 ## Configuring Your LMS
 
 ### Blackboard
