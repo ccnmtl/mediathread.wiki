@@ -28,9 +28,10 @@ PYLTI_CONFIG = {
 }
 ```
 
-3. Configure the optional settings
+3. Configure the optional settings. 
 
 ```
+# This is the default set of options configured in settings_shared.py
 LTI_TOOL_CONFIGURATION = {
     'title': 'Mediathread',
     'description': 'View and filter your Mediathread selections. '
@@ -44,8 +45,8 @@ LTI_TOOL_CONFIGURATION = {
     'landing_url': '{}://{}/course/lti/{}/'
 }
 
-# Specify domains where teaching assistants should
-# assume a Mediathread faculty role
+# Optional: Specify domains where teaching assistants
+# should assume a Mediathread faculty role
 LTI_ELEVATE_TEACHINGASSISTANTS = [
     'www.canvas.domain',
 ]
